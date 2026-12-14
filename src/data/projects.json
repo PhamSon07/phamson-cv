@@ -1,0 +1,112 @@
+[
+  {
+    "id": "phamson-cv-site",
+    "kind": "project",
+    "title": "phamson.cv: Trang cá nhân, kênh liên hệ và kho lưu trữ game tĩnh",
+    "tagline": "Mã nguồn tĩnh xây dựng bằng React, TypeScript và Tailwind CSS, tự triển khai lên GitHub Pages.",
+    "description": "Dự án trang chủ phamson.cv quản lý toàn bộ hồ sơ, kênh liên hệ và danh sách dự án/game thông qua các tệp JSON cục bộ. Đi kèm tệp public/CNAME, workflow GitHub Actions tự động build và bộ unit test Vitest kiểm tra dữ liệu trước khi xuất bản.",
+    "year": "2026",
+    "version": "v1.0.0",
+    "status": "released",
+    "featured": false,
+    "isSample": false,
+    "cardVariant": "standard",
+    "engineOrStack": ["React", "TypeScript", "Vite", "Tailwind CSS"],
+    "tags": ["Web tĩnh", "GitHub Pages", "Portfolio"],
+    "coverStyle": "sage-field",
+    "coverImage": "",
+    "highlights": [
+      "Toàn bộ thông tin cá nhân và danh mục đọc trực tiếp từ thư mục src/data/.",
+      "Tích hợp sẵn luồng xuất bản GitHub Pages qua .github/workflows/deploy.yml."
+    ],
+    "controlsOrInstall": [
+      "Chạy cục bộ: npm install rồi npm run dev",
+      "Kiểm tra trước khi đẩy: npm test, npm run lint và npm run build"
+    ],
+    "playable": {
+      "mode": "none"
+    },
+    "links": [
+      {
+        "label": "Kho mã nguồn GitHub (gắn link sau khi tạo repo)",
+        "url": "",
+        "kind": "source",
+        "configured": false
+      }
+    ]
+  },
+  {
+    "id": "sample-systems-tool",
+    "kind": "project",
+    "title": "Bản mẫu Công cụ Hệ thống Windows (Thay bằng dự án C++ của bạn)",
+    "tagline": "Khung giới thiệu cho phần mềm native Windows, tiện ích phân tích hoặc công cụ dòng lệnh tự viết.",
+    "description": "Mục mẫu để thay bằng dự án lập trình hệ thống hoặc công cụ kỹ thuật của bạn (như ứng dụng C++20, overlay, mod hoặc bộ thư viện). Sửa nội dung trực tiếp trong src/data/projects.json rồi git push.",
+    "year": "2026",
+    "version": "v0.0-template",
+    "status": "in-progress",
+    "featured": false,
+    "isSample": true,
+    "cardVariant": "bleed",
+    "engineOrStack": ["C++20", "CMake", "Windows API"],
+    "tags": ["Công cụ", "Hệ thống", "C++"],
+    "coverStyle": "deep-aqua",
+    "coverImage": "",
+    "highlights": [
+      "Trình bày rõ công nghệ sử dụng, phiên bản phát hành và cách biên dịch.",
+      "Hỗ trợ lọc theo thẻ và tìm kiếm tiếng Việt không dấu."
+    ],
+    "controlsOrInstall": ["Thay hướng dẫn biên dịch hoặc liên kết tải bản phát hành thật tại đây."],
+    "playable": {
+      "mode": "none"
+    },
+    "links": [
+      {
+        "label": "Mã nguồn GitHub (chưa gắn link)",
+        "url": "",
+        "kind": "source",
+        "configured": false
+      },
+      {
+        "label": "Tài liệu sử dụng (chưa gắn link)",
+        "url": "",
+        "kind": "docs",
+        "configured": false
+      }
+    ]
+  },
+  {
+    "id": "sample-dev-utility",
+    "kind": "project",
+    "title": "Bản mẫu Tiện ích / Giao diện Công cụ (Thay bằng dự án web hoặc mod)",
+    "tagline": "Khung hiển thị cho bảng điều khiển web, plugin công cụ phát triển hoặc tiện ích cá nhân.",
+    "description": "Mục mẫu giúp bố cục lưới 3 cột đầy đủ ngay từ đầu. Khi có thêm dự án mới, bạn có thể sửa trực tiếp mục này hoặc thêm phần tử JSON mới vào mảng trong src/data/projects.json.",
+    "year": "2025",
+    "version": "v0.1-template",
+    "status": "demo",
+    "featured": false,
+    "isSample": true,
+    "cardVariant": "standard",
+    "engineOrStack": ["TypeScript", "Node.js", "ImGui / Web"],
+    "tags": ["Tiện ích", "Công cụ", "Web tĩnh"],
+    "coverStyle": "runtime-console",
+    "coverImage": "",
+    "highlights": [
+      "Kèm khung minh họa giao diện ứng dụng tối giản theo đúng phong cách Windrow.",
+      "Đổi isSample thành false khi cập nhật dữ liệu dự án thật."
+    ],
+    "controlsOrInstall": [
+      "Cập nhật lệnh chạy hoặc liên kết dùng thử trong src/data/projects.json."
+    ],
+    "playable": {
+      "mode": "none"
+    },
+    "links": [
+      {
+        "label": "Xem tài liệu (chưa gắn link)",
+        "url": "",
+        "kind": "docs",
+        "configured": false
+      }
+    ]
+  }
+]

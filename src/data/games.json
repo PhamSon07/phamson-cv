@@ -1,0 +1,154 @@
+[
+  {
+    "id": "vector-dodge-demo",
+    "kind": "game",
+    "title": "Vector Dodge: Bản demo né vật thể 60 FPS chạy trực tiếp trên trình duyệt",
+    "tagline": "Mini-game HTML5 Canvas tích hợp sẵn để thử khung chơi ngay trong trang mà không cần cài đặt.",
+    "description": "Đây là bản demo tích hợp sẵn trong mã nguồn phamson.cv nhằm minh họa cách đăng tải game chơi trực tiếp trên web. Khi có bản build HTML5/WebGL từ Godot, Unity hoặc Phaser, bạn chép vào public/games/<slug>/ rồi đổi playable.mode sang \"iframe\" trong tệp src/data/games.json.",
+    "year": "2026",
+    "version": "v0.1-demo",
+    "status": "demo",
+    "featured": true,
+    "isSample": true,
+    "cardVariant": "standard",
+    "engineOrStack": ["HTML5 Canvas", "TypeScript", "60 FPS Loop"],
+    "tags": ["Arcade", "WebGL / HTML5", "Chơi trên web"],
+    "coverStyle": "vector-arena",
+    "coverImage": "",
+    "highlights": [
+      "Mở khung chơi ngay trong hộp thoại <dialog> mà không rời trang danh mục.",
+      "Hỗ trợ điều khiển bằng phím WASD, mũi tên hoặc kéo chuột và cảm ứng.",
+      "Tự lưu điểm cao cục bộ bằng localStorage của trình duyệt."
+    ],
+    "controlsOrInstall": [
+      "Di chuyển: phím WASD, phím mũi tên hoặc giữ kéo chuột trên khung game.",
+      "Tạm dừng: phím Space hoặc bấm nút Tạm dừng.",
+      "Chơi lại: phím R hoặc bấm nút Chơi lại sau khi kết thúc lượt."
+    ],
+    "playable": {
+      "mode": "builtin-vector-dodge",
+      "aspectRatio": "16 / 10",
+      "note": "Bản mẫu tích hợp sẵn. Thay bằng game WebGL cục bộ hoặc đường dẫn nhúng itch.io trong src/data/games.json."
+    },
+    "links": [
+      {
+        "label": "Tệp cấu hình mẫu (src/data/games.json)",
+        "url": "",
+        "kind": "source",
+        "configured": false
+      }
+    ]
+  },
+  {
+    "id": "sample-desktop-game",
+    "kind": "game",
+    "title": "Bản mẫu Game Desktop 3D (Thay bằng tựa game phát hành của bạn)",
+    "tagline": "Khung trưng bày cho game tự phát triển đóng gói cho Windows x64, tải qua GitHub Releases hoặc itch.io.",
+    "description": "Mẫu thẻ dữ liệu cho các tựa game cài đặt (.exe, .zip) lưu tệp phát hành trên GitHub Releases hoặc itch.io. Đặt ảnh chụp màn hình vào public/media/ rồi cập nhật thông tin và link tải thật trong src/data/games.json.",
+    "year": "2026",
+    "version": "v0.0-template",
+    "status": "in-progress",
+    "featured": false,
+    "isSample": true,
+    "cardVariant": "bleed",
+    "engineOrStack": ["C++ / C#", "Unreal / Unity"],
+    "tags": ["Desktop", "Windows x64", "Indie Game"],
+    "coverStyle": "warm-glow",
+    "coverImage": "",
+    "highlights": [
+      "Tách rõ mô tả gameplay, nhật ký phiên bản và hướng dẫn chạy.",
+      "Hỗ trợ gắn nhiều liên kết tải bản dựng song song với mã nguồn."
+    ],
+    "controlsOrInstall": [
+      "Giải nén tệp phát hành từ GitHub Releases hoặc itch.io.",
+      "Chạy tệp thực thi chính trên Windows 10/11 x64."
+    ],
+    "playable": {
+      "mode": "none"
+    },
+    "links": [
+      {
+        "label": "Tải bản Windows x64 (chưa gắn link)",
+        "url": "",
+        "kind": "download",
+        "configured": false
+      },
+      {
+        "label": "Trang itch.io (chưa gắn link)",
+        "url": "",
+        "kind": "play",
+        "configured": false
+      }
+    ]
+  },
+  {
+    "id": "sample-prototype-jam",
+    "kind": "game",
+    "title": "Bản mẫu Game Jam / Prototype (Thay bằng bản thử nghiệm của bạn)",
+    "tagline": "Nơi lưu các bản mẫu cơ chế gameplay làm nhanh trong 48 giờ kèm ghi chú kỹ thuật.",
+    "description": "Mục mẫu cho các bản dựng nhỏ, game jam hoặc thử nghiệm shader và vật lý. Bạn có thể chép bản xuất HTML5 của Godot vào public/games/ để người xem mở chơi ngay trên trình duyệt.",
+    "year": "2025",
+    "version": "v0.2-proto",
+    "status": "demo",
+    "featured": false,
+    "isSample": true,
+    "cardVariant": "standard",
+    "engineOrStack": ["Godot", "GDScript", "WebGL"],
+    "tags": ["Game Jam", "Prototype", "WebGL / HTML5"],
+    "coverStyle": "sky-ribbon",
+    "coverImage": "",
+    "highlights": [
+      "Dùng để lưu nhanh các ý tưởng gameplay và nhận góp ý trực tiếp.",
+      "Hỗ trợ đính kèm ảnh chụp màn hình hoặc liên kết mã nguồn."
+    ],
+    "controlsOrInstall": [
+      "Cập nhật hướng dẫn phím bấm hoặc link tải bản thử nghiệm trong src/data/games.json."
+    ],
+    "playable": {
+      "mode": "none"
+    },
+    "links": [
+      {
+        "label": "Bản phát hành Game Jam (chưa gắn link)",
+        "url": "",
+        "kind": "play",
+        "configured": false
+      }
+    ]
+  },
+  {
+    "id": "sample-shader-sandbox",
+    "kind": "game",
+    "title": "Bản mẫu Shader & Thử nghiệm Đồ họa (Thay bằng dự án của bạn)",
+    "tagline": "Khung lưu trữ các demo kỹ thuật dựng hình, hiệu ứng ánh sáng hoặc cơ chế vật lý game.",
+    "description": "Mục mẫu thứ sáu giúp lưới 3 cột luôn kín hai hàng cân đối trên màn hình lớn. Bạn có thể thay bằng demo đồ họa, mod game hoặc bản dựng thử nghiệm mới nhất trong src/data/games.json.",
+    "year": "2025",
+    "version": "v0.1-lab",
+    "status": "demo",
+    "featured": false,
+    "isSample": true,
+    "cardVariant": "bleed",
+    "engineOrStack": ["GLSL / HLSL", "DirectX 11", "C++"],
+    "tags": ["Đồ họa", "Prototype", "C++"],
+    "coverStyle": "warm-glow",
+    "coverImage": "",
+    "highlights": [
+      "Hiển thị tốt cho các bản ghi ngắn về thử nghiệm shader và đo tốc độ khung hình.",
+      "Đổi coverImage sang ảnh chụp màn hình thật trong public/media/ khi xuất bản."
+    ],
+    "controlsOrInstall": [
+      "Cập nhật liên kết video demo hoặc mã nguồn shader trong src/data/games.json."
+    ],
+    "playable": {
+      "mode": "none"
+    },
+    "links": [
+      {
+        "label": "Kho mã nguồn shader (chưa gắn link)",
+        "url": "",
+        "kind": "source",
+        "configured": false
+      }
+    ]
+  }
+]

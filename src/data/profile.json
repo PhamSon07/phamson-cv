@@ -1,0 +1,87 @@
+{
+  "name": "Phạm Sơn",
+  "handle": "@phamson",
+  "domain": "phamson.cv",
+  "role": "Lập trình viên hệ thống & Phát triển Game độc lập",
+  "location": "Việt Nam",
+  "availability": "Sẵn sàng trao đổi dự án và hợp tác kỹ thuật",
+  "email": "admin@phamson.cv",
+  "avatarInitials": "PS",
+  "avatarUrl": "",
+  "bio": "Tôi viết phần mềm, công cụ kỹ thuật và tự phát triển game. Trang này tổng hợp thông tin liên hệ chính thức cùng danh sách các dự án và bản dựng game tôi đang làm.",
+  "extendedBio": "Mọi dự án trên trang đều quản lý trực tiếp qua dữ liệu JSON tĩnh trong kho mã nguồn, đi kèm liên kết tải bản dựng hoặc chơi thử ngay trên trình duyệt với các game HTML5/WebGL.",
+  "focusAreas": [
+    {
+      "label": "Game tự phát triển",
+      "detail": "Xây dựng cơ chế chơi, vòng lặp khung hình và bản dựng thử nghiệm cho web lẫn desktop."
+    },
+    {
+      "label": "Công cụ & Hệ thống",
+      "detail": "Phát triển ứng dụng native Windows, tiện ích phân tích và công cụ hỗ trợ quy trình làm việc."
+    }
+  ],
+  "skills": [
+    {
+      "group": "Ngôn ngữ",
+      "items": ["C++", "C#", "TypeScript", "Python", "Lua"]
+    },
+    {
+      "group": "Engine & Đồ họa",
+      "items": ["Unity", "Unreal Engine", "Godot", "HTML5 Canvas", "DirectX / ImGui"]
+    },
+    {
+      "group": "Công cụ",
+      "items": ["Git", "CMake", "Vite", "Visual Studio", "GitHub Actions"]
+    }
+  ],
+  "contactLinks": [
+    {
+      "id": "email",
+      "label": "Email chính thức",
+      "handle": "admin@phamson.cv",
+      "url": "mailto:admin@phamson.cv",
+      "icon": "email",
+      "configured": true
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "Dán link github.com/username trong src/data/profile.json",
+      "url": "",
+      "icon": "github",
+      "configured": false
+    },
+    {
+      "id": "itch",
+      "label": "itch.io",
+      "handle": "Dán link trang phát hành game itch.io",
+      "url": "",
+      "icon": "itch",
+      "configured": false
+    },
+    {
+      "id": "discord",
+      "label": "Discord",
+      "handle": "Dán link hồ sơ hoặc máy chủ Discord",
+      "url": "",
+      "icon": "discord",
+      "configured": false
+    },
+    {
+      "id": "youtube",
+      "label": "YouTube",
+      "handle": "Dán link kênh devlog hoặc demo gameplay",
+      "url": "",
+      "icon": "youtube",
+      "configured": false
+    },
+    {
+      "id": "facebook",
+      "label": "Facebook",
+      "handle": "Dán link trang cá nhân nếu muốn công khai",
+      "url": "",
+      "icon": "facebook",
+      "configured": false
+    }
+  ]
+}
