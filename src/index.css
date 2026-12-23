@@ -483,6 +483,12 @@ dialog.site-dialog {
   overflow: hidden;
 }
 
+dialog.site-dialog.csdl-dialog {
+  max-width: min(1240px, calc(100vw - 20px));
+  height: min(880px, calc(100dvh - 20px));
+  max-height: calc(100dvh - 20px);
+}
+
 dialog.site-dialog::backdrop {
   background-color: rgba(12, 32, 38, 0.58);
   backdrop-filter: blur(6px);

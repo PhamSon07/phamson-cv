@@ -8,6 +8,7 @@ import { SkyHero } from './components/SkyHero';
 import { FeaturedCard } from './components/FeaturedCard';
 import { ShowcaseGrid } from './components/ShowcaseGrid';
 import { AboutBand } from './components/AboutBand';
+import { CsdlStudyBox } from './components/CsdlStudyBox';
 import { ContactAndFooter } from './components/ContactAndFooter';
 import { WorkDetailDialog } from './components/WorkDetailDialog';
 import { GamePlayerDialog } from './components/GamePlayerDialog';
@@ -80,6 +81,8 @@ export function App() {
         />
 
         <AboutBand profile={profile} gameCount={games.length} projectCount={projects.length} />
+
+        <CsdlStudyBox />
       </main>
 
       <ContactAndFooter profile={profile} />
