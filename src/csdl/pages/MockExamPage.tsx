@@ -201,8 +201,9 @@ export function MockExamPage({
             <h1 className="page-title">Thi thử chuẩn cấu trúc PTIT (INT1313)</h1>
             <p className="page-desc">
               Mô phỏng phần thi lý thuyết trắc nghiệm: {PTIT_EXAM_TOTAL_QUESTIONS} câu trong{' '}
-              {PTIT_EXAM_MINUTES} phút, tự động bốc câu tính điểm không trùng lặp từ bộ N1 2026
-              &amp; N1 phần 2 (tự loại 12 câu lỗi nguồn/không tính điểm).
+              {PTIT_EXAM_MINUTES} phút theo đúng tỷ lệ 5-10-5-5-5, tự động bốc câu tính điểm không
+              trùng lặp từ bộ N1 2026, N1 phần 2 và Đại số quan hệ onthiptit.com (tự loại 12 câu lỗi
+              nguồn/không tính điểm).
             </p>
           </div>
         </header>

@@ -91,7 +91,7 @@ export function QuestionCard({
           </span>
         )}
         {question.duplicateOf && (
-          <span className="chip" title="Câu có nội dung trùng lặp trong bộ N1 2026 & N1 phần 2">
+          <span className="chip" title="Câu có nội dung trùng lặp trong ngân hàng câu hỏi">
             <Copy size={13} aria-hidden="true" />
             Bản trùng lặp
           </span>

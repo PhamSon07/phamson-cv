@@ -94,11 +94,11 @@ export function CsdlStudyBox() {
                     Góc ôn thi cá nhân
                   </span>
                   <span className="font-mono-tech text-[12px] text-[var(--ink-2)]">
-                    250 câu · 75 lược đồ ERD · Offline
+                    285 câu · 75 lược đồ ERD · Offline
                   </span>
                 </div>
                 <h2 className="mt-1.5 text-[18px] leading-snug font-semibold tracking-[-0.018em] text-[var(--ink)]">
-                  Ôn luyện Trắc nghiệm Cơ sở dữ liệu PTIT (N1 2026 &amp; N1 phần 2)
+                  Ôn luyện Trắc nghiệm Cơ sở dữ liệu PTIT (N1 2026, N1 phần 2 &amp; ĐSQH)
                 </h2>
                 <p className="mt-1 text-[13.5px] text-[var(--ink-2)]">
                   Đã làm{' '}
@@ -140,6 +140,14 @@ export function CsdlStudyBox() {
               >
                 <BookOpen size={15} weight="duotone" aria-hidden="true" />
                 <span>N1 phần 2 (107)</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => openInModal('practice', 'onthiptit-dsqh')}
+                className="wr-btn-outline cursor-pointer !px-3 !py-2 !text-[13px]"
+              >
+                <BookOpen size={15} weight="duotone" aria-hidden="true" />
+                <span>ĐSQH (35)</span>
               </button>
               <button
                 type="button"
@@ -203,7 +211,7 @@ export function CsdlStudyBox() {
                 <Suspense
                   fallback={
                     <div className="flex h-full items-center justify-center text-sm text-[var(--ink-2)]">
-                      Đang tải bộ 250 câu trắc nghiệm CSDL...
+                      Đang tải bộ 285 câu trắc nghiệm CSDL...
                     </div>
                   }
                 >
@@ -232,7 +240,7 @@ export function CsdlStudyBox() {
           <Database size={16} weight="duotone" aria-hidden="true" />
           <span>Ôn CSDL</span>
           <span className="font-mono-tech rounded-full bg-white/20 px-1.5 py-0.5 text-[11px]">
-            250
+            285
           </span>
         </button>
       )}
@@ -268,10 +276,10 @@ export function CsdlStudyBox() {
                   id="csdl-dialog-title"
                   className="truncate text-[14.5px] font-semibold text-[var(--ink)]"
                 >
-                  Ôn luyện Trắc nghiệm CSDL PTIT (N1 2026 &amp; N1 phần 2)
+                  Ôn luyện Trắc nghiệm CSDL PTIT (N1 2026, N1 phần 2 &amp; ĐSQH)
                 </h2>
                 <span className="font-mono-tech hidden text-[11.5px] text-[var(--ink-2)] sm:inline">
-                  · 250 câu · 75 ảnh ERD
+                  · 285 câu · 75 ảnh ERD
                 </span>
               </div>
 

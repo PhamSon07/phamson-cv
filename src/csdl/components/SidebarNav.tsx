@@ -98,7 +98,7 @@ export function SidebarNav({
             )}
           </button>
           <div className="text-sm muted" style={{ padding: '0 4px', fontSize: 12 }}>
-            Nguồn: N1 2026 &amp; N1 phần 2 ({totalQuestions} câu)
+            Nguồn: N1 2026, N1 p2 &amp; onthiptit ({totalQuestions} câu)
           </div>
         </div>
       </aside>

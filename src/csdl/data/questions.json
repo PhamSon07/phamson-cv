@@ -1,11 +1,11 @@
 {
   "source": {
-    "url": "Luyen-trac-nghiem-CSDL.html (N1 2026 & N1 phần 2)",
+    "url": "Luyen-trac-nghiem-CSDL.html (N1 2026 & N1 phần 2) + onthiptit.com (Đại số quan hệ)",
     "manifestVersion": 2026,
-    "subjectBundleVersion": 1,
-    "totalQuestions": 250,
-    "uniqueQuestions": 196,
-    "scoreableQuestions": 238,
+    "subjectBundleVersion": 2,
+    "totalQuestions": 285,
+    "uniqueQuestions": 227,
+    "scoreableQuestions": 273,
     "imageCount": 75,
     "exams": [
       {
@@ -21,6 +21,13 @@
         "title": "Bài thực hành lý thuyết N1 phần 2",
         "topics": "Phụ thuộc hàm, khóa và dạng chuẩn",
         "count": 107
+      },
+      {
+        "id": "onthiptit-dsqh",
+        "name": "ĐSQH (onthiptit)",
+        "title": "Đại số quan hệ - onthiptit.com",
+        "topics": "Phép chọn σ, chiếu π, nối ⋈, chia ÷ và tương đương biểu thức",
+        "count": 35
       }
     ]
   },
@@ -9536,6 +9543,1263 @@
         "fds": ["AC->D", "D->E", "E->B", "B->F"],
         "target": "AC"
       }
+    },
+    {
+      "id": "ra-001",
+      "index": 251,
+      "examNumber": 1,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Tính phân phối đúng của lọc trên hợp:",
+      "choices": [
+        "σ_θ(R ∪ S) = σ_θ(R) ∩ σ_θ(S)",
+        "σ_θ(R ∪ S) = σ_θ(R) ∪ σ_θ(S)",
+        "σ_θ(R ∪ S) = σ_θ(R) × σ_θ(S)",
+        "Không có tính phân phối"
+      ],
+      "answer": 1,
+      "correctAnswers": [1],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Phép chọn phân phối qua phép hợp: σ_θ(R ∪ S) = σ_θ(R) ∪ σ_θ(S).",
+        "rule": "Luật tương đương đại số quan hệ: phép chọn σ_θ phân phối được qua cả hợp (∪), giao (∩) và hiệu (−), giữ nguyên phép toán tập hợp ban đầu.",
+        "steps": [
+          "Một bộ t thuộc σ_θ(R ∪ S) khi và chỉ khi t thuộc (R ∪ S) và thỏa mãn điều kiện θ.",
+          "Điều đó tương đương với (t ∈ R và θ(t)) HOẶC (t ∈ S và θ(t)).",
+          "Tức là t ∈ σ_θ(R) ∪ σ_θ(S)."
+        ],
+        "optionAnalysis": [
+          "Sai. Đổi hợp (∪) thành giao (∩) sẽ chỉ giữ lại các bộ có mặt ở đồng thời cả R và S.",
+          "Đúng. Lọc sau khi hợp cho kết quả y hệt việc lọc riêng trên R và S rồi hợp lại.",
+          "Sai. Tích Đề-các (×) ghép cặp bộ và làm thay đổi lược đồ thuộc tính, hoàn toàn khác phép hợp.",
+          "Sai. Phép chọn có tính phân phối chuẩn xác qua phép hợp (giúp hệ quản trị CSDL đẩy phép lọc xuống sớm hơn để giảm kích thước bảng trung gian)."
+        ],
+        "examTip": "Nhớ nhanh: σ_θ phân phối và giữ nguyên dấu cho cả ba phép tập hợp ∪, ∩, −."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-002",
+      "index": 252,
+      "examNumber": 2,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Cho R(A,B), S(B,C). Đẳng thức đẩy chiếu đúng:",
+      "choices": [
+        "π_{A,C}(R ⋈ S) = (π_A R) ⋈ (π_C S)",
+        "π_{A,C}(R ⋈ S) = π_{A,C}((π_{A,B}R) ⋈ (π_{B,C}S))",
+        "π_{A,C}(R × S) = (π_{A,B}R) ⋈ (π_{B,C}S)",
+        "π_{A,C}(R ⋈ S) = (π_A R) × (π_C S)"
+      ],
+      "answer": 1,
+      "correctAnswers": [1],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Khi đẩy phép chiếu qua phép nối tự nhiên R(A,B) ⋈ S(B,C), bắt buộc phải giữ lại thuộc tính nối chung B trước khi nối, sau đó mới chiếu lên {A, C}.",
+        "rule": "Đẩy phép chiếu qua join: π_L(R ⋈ S) = π_L(π_{L1 ∪ J}(R) ⋈ π_{L2 ∪ J}(S)), trong đó J là tập thuộc tính nối chung giữa R và S.",
+        "steps": [
+          "R có các thuộc tính {A, B}, S có {B, C}; thuộc tính nối chung là B.",
+          "Nếu chiếu bỏ B trước khi nối, hai bảng không còn thuộc tính chung B để khớp giá trị, phép nối tự nhiên sẽ biến thành tích Đề-các.",
+          "Do đó trước khi nối phải giữ {A, B} ở R và {B, C} ở S, nối xong mới chiếu lấy {A, C}: π_{A,C}((π_{A,B}R) ⋈ (π_{B,C}S))."
+        ],
+        "optionAnalysis": [
+          "Sai vì đã loại bỏ thuộc tính nối B trước khi nối, làm mất điều kiện khớp B và biến thành tích Đề-các.",
+          "Đúng. Giữ lại thuộc tính nối B trên cả hai nhánh khi chiếu sớm, rồi mới chiếu kết quả cuối lấy A, C.",
+          "Sai vì đổi phép nối tự nhiên (⋈) ở vế trái thành tích Đề-các (×), hai vế không tương đương.",
+          "Sai vì bỏ điều kiện khớp trên B và thay bằng tích Đề-các (×), sinh ra mọi tổ hợp (A, C) kể cả khi không cùng B."
+        ],
+        "examTip": "Nguyên tắc khi đẩy phép chiếu π xuống dưới ⋈: LUÔN giữ lại cột khóa nối (join key) cho tới sau khi nối xong."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-003",
+      "index": 253,
+      "examNumber": 3,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "RA làm việc theo tập (không trùng lặp). Phép SQL tương ứng với hợp trong RA là:",
+      "choices": ["EXCEPT", "INTERSECT", "UNION", "UNION ALL"],
+      "answer": 2,
+      "correctAnswers": [2],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Đại số quan hệ dùng ngữ nghĩa tập hợp (tự loại bỏ bộ trùng), nên phép hợp (∪) tương ứng với UNION trong SQL.",
+        "rule": "SQL mặc định dùng ngữ nghĩa đa tập (bag/multiset), nhưng riêng UNION loại bỏ các dòng trùng lặp giống phép hợp tập hợp (∪) trong đại số quan hệ; còn UNION ALL giữ lại dòng trùng.",
+        "steps": [
+          "Phép hợp R ∪ S trong đại số quan hệ trả về tập các bộ thuộc R hoặc S và không có bộ trùng.",
+          "Trong SQL: UNION thực hiện hợp và khử trùng lặp; UNION ALL giữ trùng; INTERSECT là giao (∩); EXCEPT là hiệu (−)."
+        ],
+        "optionAnalysis": [
+          "Sai. EXCEPT tương ứng với phép hiệu (R − S).",
+          "Sai. INTERSECT tương ứng với phép giao (R ∩ S).",
+          "Đúng. UNION thực hiện phép hợp và tự động loại bỏ các dòng trùng lặp, khớp với ngữ nghĩa tập hợp của đại số quan hệ.",
+          "Sai. UNION ALL giữ lại các dòng trùng lặp (ngữ nghĩa đa tập / bag)."
+        ],
+        "examTip": "Ghi nhớ bảng đối chiếu RA - SQL: ∪ = UNION, ∩ = INTERSECT, − = EXCEPT (hoặc MINUS ở Oracle)."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-004",
+      "index": 254,
+      "examNumber": 4,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Phát biểu đúng về tính chất idempotent:",
+      "choices": [
+        "σ_θ(σ_θ(R)) = σ_θ(R)",
+        "π_X(π_Y(R)) = π_Y(R) với mọi X,Y",
+        "σ_θ(R) = R với mọi θ",
+        "π_X(R) = R với mọi X"
+      ],
+      "answer": 0,
+      "correctAnswers": [0],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Phép chọn có tính lũy đẳng (idempotent): lọc hai lần liên tiếp cùng điều kiện θ cho kết quả bằng lọc một lần, tức σ_θ(σ_θ(R)) = σ_θ(R).",
+        "rule": "Một phép toán f có tính lũy đẳng nếu f(f(x)) = f(x). Với phép chọn: tập bộ đã thỏa θ đem lọc lại theo θ vẫn giữ nguyên toàn bộ.",
+        "steps": [
+          "Lần lọc đầu σ_θ(R) giữ lại mọi bộ t ∈ R sao cho θ(t) = đúng.",
+          "Lần lọc thứ hai σ_θ(...) kiểm tra lại chính điều kiện θ trên các bộ đã thỏa θ, nên không loại thêm bộ nào.",
+          "Vì vậy σ_θ(σ_θ(R)) = σ_θ(R) luôn đúng với mọi R và mọi θ."
+        ],
+        "optionAnalysis": [
+          "Đúng. Đây chính là phát biểu chuẩn của tính lũy đẳng cho phép chọn.",
+          "Sai. Phép chiếu chỉ rút gọn khi X ⊆ Y (và kết quả là π_X(R), không phải π_Y(R)); nếu X không phải tập con của Y thì biểu thức thậm chí không hợp lệ.",
+          "Sai. σ_θ(R) chỉ bằng R khi mọi bộ của R đều thỏa θ, không đúng với mọi θ.",
+          "Sai. π_X(R) chỉ bằng R khi X chứa toàn bộ tập thuộc tính của R."
+        ],
+        "examTip": "Nhớ từ khóa 'idempotent' (lũy đẳng) = áp dụng lặp lại cùng phép toán không làm thay đổi kết quả: f(f(R)) = f(R)."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-005",
+      "index": 255,
+      "examNumber": 5,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Mục đích chính của phép đổi tên ρ trong join tự nhiên là:",
+      "choices": [
+        "Tránh đụng tên thuộc tính trước khi join",
+        "Xóa thuộc tính",
+        "Loại bỏ bộ trùng",
+        "Sắp xếp kết quả"
+      ],
+      "answer": 0,
+      "correctAnswers": [0],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Phép đổi tên ρ khi dùng trước phép nối tự nhiên giúp đổi tên thuộc tính để tránh trùng tên ngoài ý muốn (hoặc làm trùng tên đúng cột cần nối).",
+        "rule": "Natural join (⋈) tự động so khớp theo tất cả các thuộc tính trùng tên giữa hai quan hệ; dùng phép đổi tên ρ để tránh đụng tên thuộc tính không muốn nối (hoặc đổi tên khi tự nối một bảng với chính nó).",
+        "steps": [
+          "Nếu hai bảng R và S có cột trùng tên (ví dụ cùng có cột Name) nhưng không phải khóa nối, phép R ⋈ S sẽ ép so khớp cả cột Name gây sai nghĩa.",
+          "Dùng ρ đổi tên cột trước khi nối giúp kiểm soát chính xác những cột nào được phép khớp trong natural join."
+        ],
+        "optionAnalysis": [
+          "Đúng. Đổi tên thuộc tính/quan hệ để tránh xung đột tên (hoặc phân biệt hai bản sao khi self-join) trước khi thực hiện natural join.",
+          "Sai. Xóa/giữ cột là nhiệm vụ của phép chiếu π, không phải ρ.",
+          "Sai. Đại số quan hệ theo ngữ nghĩa tập hợp tự động không có bộ trùng; ρ không làm nhiệm vụ lọc trùng.",
+          "Sai. Đại số quan hệ cơ bản làm việc trên tập hợp không có thứ tự nên không có khái niệm sắp xếp ở ρ."
+        ],
+        "examTip": "Ký hiệu ρ (rho) = Rename: chỉ đổi tên quan hệ hoặc tên cột, không đổi số dòng hay dữ liệu bên trong."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-006",
+      "index": 256,
+      "examNumber": 6,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Với R(A,B) và S(B), biểu thức trả về các bộ của R không có B khớp trong S là:",
+      "choices": ["R − π_{A,B}(R ⋈ S)", "σ_{B ∉ S}(R)", "π_A(R) − π_A(S)", "R ÷ S"],
+      "answer": 0,
+      "correctAnswers": [0],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Để lấy các bộ của R(A,B) mà giá trị B không xuất hiện trong S(B), ta lấy toàn bộ R trừ đi các bộ của R có khớp với S: R − π_{A,B}(R ⋈ S).",
+        "rule": "Phép phản nối (anti-join / semi-join bù) trong đại số quan hệ cơ bản được biểu diễn bằng hiệu giữa R và tập các bộ của R nối khớp được với S: R − π_{attrs(R)}(R ⋈ S).",
+        "steps": [
+          "R ⋈ S ghép các bộ của R(A,B) có giá trị B trùng với một giá trị B nào đó trong S(B).",
+          "Chiếu π_{A,B}(R ⋈ S) đảm bảo lược đồ kết quả có đúng các cột (A, B) khả hợp với R (thực tế R ⋈ S ở đây đã có lược đồ {A, B}).",
+          "Lấy R − π_{A,B}(R ⋈ S) sẽ loại bỏ toàn bộ các bộ đã khớp, giữ lại đúng các bộ của R không có B nào trong S."
+        ],
+        "optionAnalysis": [
+          "Đúng. Lấy tập gốc R trừ đi tập các bộ của R đã nối khớp với S, đúng cả về ngữ nghĩa lẫn tính khả hợp lược đồ của phép hiệu.",
+          "Sai. Đại số quan hệ chuẩn không cho phép viết điều kiện vị từ tập hợp 'B ∉ S' trực tiếp bên trong phép chọn σ.",
+          "Sai. S(B) không hề có thuộc tính A nên π_A(S) không hợp lệ; hơn nữa yêu cầu trả về bộ (A, B) chứ không chỉ cột A.",
+          "Sai. Phép chia R ÷ S trả về các giá trị A đi kèm với TẤT CẢ giá trị B trong S, hoàn toàn ngược với yêu cầu 'không khớp B nào'."
+        ],
+        "examTip": "Mẫu công thức 'không có / chưa từng' trong đại số quan hệ gần như luôn có dạng: (Tất cả) − (Những phần tử CÓ khớp qua ⋈)."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-007",
+      "index": 257,
+      "examNumber": 7,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Phép chia R(A,B) ÷ S(B) trả về:",
+      "choices": [
+        "Tập cặp (A,B) không có trong S",
+        "Tập các A xuất hiện với ít nhất một B trong S",
+        "Tập các giá trị B xuất hiện với mọi A trong R",
+        "Tập giá trị A xuất hiện với mọi giá trị B trong S"
+      ],
+      "answer": 3,
+      "correctAnswers": [3],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Phép chia R(A,B) ÷ S(B) trả về tập các giá trị A xuất hiện trong R cùng với MỌI giá trị B có trong S.",
+        "rule": "Định nghĩa phép chia (Division): với R(X, Y) và S(Y), kết quả R ÷ S = { x ∈ π_X(R) | ∀y ∈ S, (x, y) ∈ R }. Về mặt biểu diễn tương đương: π_A(R) − π_A((π_A(R) × S) − R).",
+        "steps": [
+          "Lược đồ kết quả của R(A,B) ÷ S(B) chỉ gồm tập thuộc tính còn lại sau khi bỏ thuộc tính của S, tức chỉ còn cột A.",
+          "Một giá trị a được chọn nếu với mọi b nằm trong S, cặp (a, b) đều tồn tại trong R."
+        ],
+        "optionAnalysis": [
+          "Sai. Kết quả phép chia chỉ chứa thuộc tính A, không chứa cặp (A, B), và điều kiện là 'có mặt với mọi B' chứ không phải 'không có trong S'.",
+          "Sai. 'Ít nhất một B' là ngữ nghĩa của phép nối tự nhiên chiếu lên A: π_A(R ⋈ S), không phải phép chia.",
+          "Sai. Đảo ngược vai trò A và B: phép chia R(A,B) ÷ S(B) trả về giá trị thuộc cột A, không phải cột B.",
+          "Đúng. Định nghĩa chính xác của phép chia quan hệ (dùng cho các câu truy vấn lượng từ phổ quát 'với mọi / tất cả')."
+        ],
+        "examTip": "Thấy từ khóa 'tất cả / mọi' (ví dụ: sinh viên học TẤT CẢ các môn khoa CNTT) -> nghĩ ngay tới phép chia ÷."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-008",
+      "index": 258,
+      "examNumber": 8,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Định nghĩa đúng của theta-join: R ⋈_θ S = ?",
+      "choices": ["σ_θ(R) ∪ σ_θ(S)", "σ_θ(R × S)", "π_θ(R × S)", "σ_θ(R) × S"],
+      "answer": 1,
+      "correctAnswers": [1],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Phép nối theo điều kiện (theta-join) được định nghĩa bằng cách lấy tích Đề-các R × S rồi chọn các bộ thỏa điều kiện θ: R ⋈_θ S = σ_θ(R × S).",
+        "rule": "Theta-join là phép toán suy dẫn từ hai phép toán cơ bản tích Đề-các (×) và chọn (σ): R ⋈_θ S ≡ σ_θ(R × S).",
+        "steps": [
+          "Bước 1: Ghép mọi bộ của R với mọi bộ của S bằng tích Đề-các R × S.",
+          "Bước 2: Lọc giữ lại các cặp bộ thỏa mãn biểu thức điều kiện θ bằng phép chọn σ_θ."
+        ],
+        "optionAnalysis": [
+          "Sai. Phép hợp yêu cầu R và S khả hợp lược đồ và không ghép nối các bộ giữa hai bảng.",
+          "Đúng. Đây là định nghĩa chuẩn của theta-join trong đại số quan hệ.",
+          "Sai. Phép chiếu π nhận danh sách thuộc tính, không nhận biểu thức điều kiện θ.",
+          "Sai. Điều kiện θ thường so sánh cột của R với cột của S nên không thể chỉ áp dụng σ_θ lên riêng R."
+        ],
+        "examTip": "Nối = Tích Đề-các + Lọc. Nếu θ chỉ gồm phép so sánh bằng (=) thì gọi là equi-join; bỏ cột trùng nữa thì thành natural join."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-009",
+      "index": 259,
+      "examNumber": 9,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Tính chất kết hợp của natural join đúng là:",
+      "choices": [
+        "(R × S) ⋈ T = R × (S ⋈ T)",
+        "(R ⋈ S) ⋈ T = R ⋈ (S ⋈ T)",
+        "Không có tính kết hợp",
+        "(R ⋈ S) × T = R ⋈ (S × T)"
+      ],
+      "answer": 1,
+      "correctAnswers": [1],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Phép nối tự nhiên có tính kết hợp: (R ⋈ S) ⋈ T = R ⋈ (S ⋈ T).",
+        "rule": "Phép nối tự nhiên (⋈) vừa có tính giao hoán (R ⋈ S = S ⋈ R) vừa có tính kết hợp ((R ⋈ S) ⋈ T = R ⋈ (S ⋈ T)).",
+        "steps": [
+          "Phép nối tự nhiên so khớp tất cả các thuộc tính trùng tên giữa các quan hệ tham gia.",
+          "Dù nối R với S trước rồi nối T, hay nối S với T trước rồi nối R, một bộ kết quả đều thỏa đồng thời mọi điều kiện bằng nhau trên các thuộc tính cùng tên.",
+          "Vì vậy (R ⋈ S) ⋈ T = R ⋈ (S ⋈ T)."
+        ],
+        "optionAnalysis": [
+          "Sai. Trộn phép tích Đề-các (×) với phép nối tự nhiên (⋈) không đảm bảo tương đương nếu R và T có cột trùng tên (ở vế trái R × S gặp xung đột tên hoặc không khớp với T theo cùng cách).",
+          "Đúng. Tính chất kết hợp chuẩn của phép nối tự nhiên.",
+          "Sai. Natural join có cả tính kết hợp lẫn tính giao hoán, nhờ đó DBMS mới tự do chọn thứ tự nối hiệu quả.",
+          "Sai. Vế trái nối R với S rồi nhân T, vế phải nhân S với T rồi nối R; nếu R và T có cột trùng tên thì hai vế cho kết quả khác nhau."
+        ],
+        "examTip": "Cả ⋈ và × đều có tính kết hợp riêng với chính nó, nhưng KHÔNG được đổi lẫn giữa × và ⋈ trong cùng một biểu thức."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-010",
+      "index": 260,
+      "examNumber": 10,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Với quan hệ E, mệnh đề tương đương nào đúng? σ_{age>30}(σ_{dept='IT'}(E)) = ?",
+      "choices": [
+        "π_{age,dept}(E)",
+        "σ_{age>30}(E) × σ_{dept='IT'}(E)",
+        "σ_{age>30}(E) ∪ σ_{dept='IT'}(E)",
+        "σ_{age>30 ∧ dept='IT'}(E)"
+      ],
+      "answer": 3,
+      "correctAnswers": [3],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Hai phép chọn lồng nhau tương đương với một phép chọn duy nhất nối các điều kiện bằng phép hội logic (∧): σ_{age>30 ∧ dept='IT'}(E).",
+        "rule": "Quy tắc gộp/tách phép chọn (Cascade of Selection): σ_{θ1}(σ_{θ2}(E)) = σ_{θ1 ∧ θ2}(E) = σ_{θ2}(σ_{θ1}(E)).",
+        "steps": [
+          "Phép chọn trong giữ các bộ có dept='IT'.",
+          "Phép chọn ngoài tiếp tục lọc trên tập đó các bộ có age>30.",
+          "Một bộ xuất hiện ở kết quả khi thỏa đồng thời cả hai điều kiện: age>30 ∧ dept='IT'."
+        ],
+        "optionAnalysis": [
+          "Sai. Phép chiếu π chỉ chọn cột, hoàn toàn không lọc theo giá trị age>30 hay dept='IT'.",
+          "Sai. Tích Đề-các ghép hai tập kết quả thành cặp bản ghi, nhân đôi số cột.",
+          "Sai. Phép hợp (∪) tương ứng với điều kiện HOẶC (∨), không phải VÀ (∧).",
+          "Đúng. Lồng hai phép chọn liên tiếp tương đương một phép chọn với điều kiện hội (∧)."
+        ],
+        "examTip": "Nhớ nhanh: Chọn lồng nhau = VÀ (∧); Hợp hai phép chọn = HOẶC (∨)."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-011",
+      "index": 261,
+      "examNumber": 11,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Cho STUDENT(SID, Major), COURSE(CID, Title, Dept), ENROLL(SID, CID). Lấy Title của các môn thuộc Dept có giá trị là 'CS' mà không có sinh viên với Major là 'CS' nào đăng ký. Biểu thức đúng là?",
+      "choices": [
+        "π_(Title)(σ_(Dept='CS')(COURSE)) − π_(Title)(σ_(Major='CS')(STUDENT) ⋈ ENROLL ⋈ COURSE)",
+        "π_(Title)(σ_(Dept='CS')(COURSE)) − π_(Title)(σ_(Dept='CS')(σ_(Major='CS')(STUDENT) ⋈ ENROLL ⋈ COURSE))",
+        "π_(Title)(σ_(Dept='CS' ∧ Major='CS')(COURSE ⋈ ENROLL ⋈ STUDENT))",
+        "π_(Title)(σ_(Dept='CS')(COURSE ⋈ ENROLL)) − π_(Title)(σ_(Major='CS')(STUDENT))"
+      ],
+      "answer": 1,
+      "correctAnswers": [1],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Lấy Title các môn thuộc Dept='CS', trừ đi Title các môn thuộc Dept='CS' mà có sinh viên Major='CS' đăng ký.",
+        "rule": "Truy vấn dạng 'các X thỏa P nhưng KHÔNG có Y thỏa Q liên kết': π_attr(σ_P(X)) − π_attr(σ_P(σ_Q(Y) ⋈ Link ⋈ X)). Cần giữ lại điều kiện P ở vế trừ khi thuộc tính chiếu (Title) không phải là khóa duy nhất.",
+        "steps": [
+          "Vế trái: lấy Title của tất cả các môn khoa CS -> π_(Title)(σ_(Dept='CS')(COURSE)).",
+          "Vế phải: tìm các môn thuộc khoa CS có ít nhất một sinh viên ngành CS đăng ký -> nối σ_(Major='CS')(STUDENT) ⋈ ENROLL ⋈ COURSE, lọc thêm σ_(Dept='CS') rồi chiếu lấy Title.",
+          "Tại sao cần lọc σ_(Dept='CS') ở vế phải? Vì nếu một môn khoa khác (ví dụ Dept='IT') vô tình trùng Title với một môn khoa CS và có sinh viên CS đăng ký, vế trừ không lọc Dept='CS' sẽ trừ nhầm mất môn khoa CS đó.",
+          "Trừ hai tập trên thu được các Title môn khoa CS chưa có sinh viên CS nào đăng ký."
+        ],
+        "optionAnalysis": [
+          "Chưa chặt bằng phương án đúng: thiếu điều kiện σ_(Dept='CS') ở vế trừ. Nếu hai khoa khác nhau có môn trùng Title và sinh viên CS chỉ học môn của khoa kia, phép trừ theo Title sẽ loại nhầm môn của khoa CS.",
+          "Đúng. Lọc σ_(Dept='CS') ở cả hai vế giúp phép trừ trên Title an toàn ngay cả khi các khoa khác có môn trùng tên.",
+          "Sai. Biểu thức này không có phép trừ nên trả về ngược lại: các môn khoa CS CÓ sinh viên CS đăng ký.",
+          "Sai. Vế trái thiếu những môn CS chưa ai đăng ký (do đã nối ENROLL), còn vế phải chiếu Title trên STUDENT không hợp lệ vì STUDENT không có cột Title."
+        ],
+        "examTip": "Bẫy kinh điển của đề PTIT: khi trừ hai tập theo thuộc tính không phải khóa (như Title), LUÔN giữ điều kiện lọc của bảng mục tiêu (Dept='CS') ở cả vế trừ."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-012",
+      "index": 262,
+      "examNumber": 12,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Cho COURSE(CID, Title), ENROLL(SID, CID), và giả sử Title là duy nhất. Lấy SID của sinh viên đã đăng ký CẢ HAI môn có Title là 'Database' và 'AI'. Biểu thức đúng là?",
+      "choices": [
+        "π_(SID)(ENROLL ⋈ σ_(Title='Database')(COURSE)) ∩ π_(SID)(ENROLL ⋈ σ_(Title='AI')(COURSE))",
+        "π_(SID)(ENROLL ⋈ σ_(Title='Database')(COURSE)) ∪ π_(SID)(ENROLL ⋈ σ_(Title='AI')(COURSE))",
+        "π_(SID)(σ_(Title='Database' ∧ Title='AI')(ENROLL ⋈ COURSE))",
+        "π_(SID)(ENROLL) − (π_(SID)(ENROLL ⋈ σ_(Title='Database')(COURSE)) ∩ π_(SID)(ENROLL ⋈ σ_(Title='AI')(COURSE)))"
+      ],
+      "answer": 0,
+      "correctAnswers": [0],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Tìm tập SID đăng ký môn 'Database' và tập SID đăng ký môn 'AI', sau đó lấy phép giao (∩) của hai tập này.",
+        "rule": "Để kiểm tra một thực thể liên kết đồng thời với HAI giá trị khác nhau (CẢ HAI môn X và Y), phải tách thành hai truy vấn lấy khóa (SID) rồi dùng phép giao (∩), không viết AND trên cùng một dòng ENROLL ⋈ COURSE.",
+        "steps": [
+          "Tập 1: SID sinh viên đăng ký 'Database' = π_(SID)(ENROLL ⋈ σ_(Title='Database')(COURSE)).",
+          "Tập 2: SID sinh viên đăng ký 'AI' = π_(SID)(ENROLL ⋈ σ_(Title='AI')(COURSE)).",
+          "Lấy giao (∩) hai tập SID thu được đúng các sinh viên đã đăng ký CẢ HAI môn."
+        ],
+        "optionAnalysis": [
+          "Đúng. Giao của hai tập SID trả về đúng sinh viên có mặt ở cả hai danh sách đăng ký.",
+          "Sai. Phép hợp (∪) trả về sinh viên đăng ký 'Database' HOẶC 'AI' (chỉ cần 1 trong 2 môn).",
+          "Sai. Một dòng đơn lẻ trong ENROLL ⋈ COURSE chỉ có một giá trị Title duy nhất, nên điều kiện Title='Database' ∧ Title='AI' luôn sai và trả về tập rỗng.",
+          "Sai. Lấy tất cả SID trong ENROLL trừ đi tập giao sẽ trả về các sinh viên KHÔNG đăng ký đồng thời cả hai môn."
+        ],
+        "examTip": "Cảnh giác bẫy chết người: Title='A' ∧ Title='B' trên cùng một bảng luôn cho kết quả RỖNG! Muốn 'cả A và B' phải dùng phép giao ∩."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-013",
+      "index": 263,
+      "examNumber": 13,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Cho STUDENT(SID, Name, Major, GPA), COURSE(CID, Title, Dept), ENROLL(SID, CID, Semester, Grade). Lấy Name của sinh viên ngành 'CS' và đã đăng ký ít nhất một môn thuộc Dept có giá trị là 'CS'. Biểu thức đúng là?",
+      "choices": [
+        "π_(Name)(σ_(Major='CS')(STUDENT))",
+        "π_(Name)(σ_(Dept='CS')(COURSE ⋈ ENROLL))",
+        "π_(Name)(σ_(Major='CS' ∧ Dept='CS')(STUDENT ⋈ ENROLL ⋈ COURSE))",
+        "π_(Name)(σ_(Major='CS')(STUDENT)) − π_(Name)(σ_(Dept='CS')(COURSE ⋈ ENROLL ⋈ STUDENT))"
+      ],
+      "answer": 2,
+      "correctAnswers": [2],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Nối STUDENT ⋈ ENROLL ⋈ COURSE, lọc điều kiện Major='CS' ∧ Dept='CS' rồi chiếu thuộc tính Name.",
+        "rule": "Khi cần thuộc tính nằm ở nhiều bảng (Name, Major ở STUDENT; Dept ở COURSE; liên kết đăng ký qua ENROLL), thực hiện nối tự nhiên 3 bảng theo SID và CID, lọc điều kiện kết hợp bằng ∧, sau đó chiếu cột kết quả.",
+        "steps": [
+          "Nối STUDENT ⋈ ENROLL (theo SID) để chỉ giữ những sinh viên có đăng ký học.",
+          "Nối tiếp với COURSE (theo CID) để lấy thông tin Dept của môn học đã đăng ký.",
+          "Lọc đồng thời hai điều kiện Major='CS' và Dept='CS' bằng σ_(Major='CS' ∧ Dept='CS').",
+          "Chiếu lấy Name bằng π_(Name) (ngữ nghĩa tập hợp tự khử trùng nếu sinh viên đăng ký nhiều môn CS)."
+        ],
+        "optionAnalysis": [
+          "Sai. Chỉ lấy mọi sinh viên ngành CS mà không kiểm tra xem họ đã đăng ký môn nào thuộc Dept='CS' hay chưa.",
+          "Sai. COURSE ⋈ ENROLL không chứa thuộc tính Name (và cũng không lọc Major='CS').",
+          "Đúng. Nối đủ 3 bảng, kiểm tra đồng thời Major='CS' và Dept='CS', rồi chiếu lấy Name.",
+          "Sai. Phép trừ này lấy các sinh viên ngành CS KHÔNG đăng ký môn nào của Dept='CS' (ngược yêu cầu đề)."
+        ],
+        "examTip": "Kiểm tra nhanh 3 yếu tố của câu truy vấn nối: (1) Đủ bảng chứa mọi cột dùng trong σ và π chưa? (2) Thứ tự σ làm trước π hay sau? (3) Phép tập hợp đúng chiều chưa?"
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-014",
+      "index": 264,
+      "examNumber": 14,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Cho COURSE(CID, Title, Dept, Credits), ENROLL(SID, CID, Semester, Grade). Lấy CID của các môn thuộc 'CS' Dept có ít nhất một bản ghi đăng ký trong '2025_Fall' Semester. Biểu thức đúng là?",
+      "choices": [
+        "π_(CID)(σ_(Semester='2025_Fall')(COURSE ⋈ ENROLL))",
+        "π_(CID)(σ_(Dept='CS')(COURSE)) − π_(CID)(σ_(Semester='2025_Fall')(ENROLL))",
+        "π_(CID)(σ_(Dept='CS' ∧ Semester='2025_Fall')(COURSE ⋈ ENROLL))",
+        "π_(CID)(σ_(Dept='CS')(COURSE)) ∪ π_(CID)(σ_(Semester='2025_Fall')(ENROLL))"
+      ],
+      "answer": 2,
+      "correctAnswers": [2],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "C đúng: nối COURSE với ENROLL theo CID, chọn các bộ vừa thuộc Dept CS vừa đăng ký trong 2025_Fall rồi chiếu CID. Phép giao π_CID(σ_CS(COURSE)) ∩ π_CID(σ_2025_Fall(ENROLL)) cũng cho kết quả đúng, nhưng D dùng phép hợp (∪) nên lấy cả môn không thuộc CS. A thiếu điều kiện Dept, B là phép trừ nên lấy các môn CS KHÔNG có đăng ký.",
+      "explanation": {
+        "summary": "Nối COURSE với ENROLL theo CID, chọn các bản ghi thỏa đồng thời Dept='CS' ∧ Semester='2025_Fall', rồi chiếu lấy CID.",
+        "rule": "Phép nối tự nhiên COURSE ⋈ ENROLL tự động loại các môn không có đăng ký; lọc trên hai thuộc tính nằm ở hai bảng khác nhau sau khi nối bằng điều kiện ∧ rồi chiếu CID.",
+        "steps": [
+          "COURSE có (CID, Dept), ENROLL có (SID, CID, Semester); nối tự nhiên theo CID.",
+          "Chỉ giữ các dòng có Dept='CS' và Semester='2025_Fall' bằng σ_(Dept='CS' ∧ Semester='2025_Fall').",
+          "Chiếu lấy CID bằng π_(CID) (tự loại bỏ trùng lặp khi một môn có nhiều sinh viên đăng ký)."
+        ],
+        "optionAnalysis": [
+          "Sai vì thiếu điều kiện Dept='CS' (lấy cả các môn của khoa khác có đăng ký trong học kỳ 2025_Fall).",
+          "Sai vì dùng phép hiệu (−), cho ra các môn khoa CS KHÔNG có đăng ký trong 2025_Fall.",
+          "Đúng. Nối COURSE với ENROLL, lọc đủ cả Dept='CS' và Semester='2025_Fall', sau đó chiếu CID.",
+          "Sai vì dùng phép hợp (∪), lấy cả các môn khoa CS không mở trong 2025_Fall lẫn các môn khoa khác mở trong 2025_Fall."
+        ],
+        "examTip": "Phép giao π_CID(σ_CS(COURSE)) ∩ π_CID(σ_2025_Fall(ENROLL)) cũng tương đương, nhưng nếu đề dùng ∪ thì sai hoàn toàn."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-015",
+      "index": 265,
+      "examNumber": 15,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Cho STUDENT(SID, Name, Major, GPA), ENROLL(SID, CID, Semester, Grade). Lấy (SID, Name) của sinh viên có GPA lớn hơn hoặc bằng 3.2 và có đăng ký học trong học kỳ '2025_Spring' Semester. Biểu thức đại số quan hệ nào đúng?",
+      "choices": [
+        "π_(SID,Name)(σ_(GPA≥3.2 ∧ Semester='2025_Spring')(STUDENT ⋈ ENROLL))",
+        "σ_(GPA≥3.2 ∧ Semester='2025_Spring')(π_(SID,Name)(STUDENT ⋈ ENROLL))",
+        "π_(SID,Name)(σ_(Semester='2025_Spring')(STUDENT) ⋈ σ_(GPA≥3.2)(ENROLL))",
+        "π_(SID,Name)(σ_(GPA≥3.2)(STUDENT) ⋈ σ_(Semester='2025_Spring')(COURSE))"
+      ],
+      "answer": 0,
+      "correctAnswers": [0],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Nối STUDENT với ENROLL theo SID, lọc đồng thời GPA≥3.2 ∧ Semester='2025_Spring', rồi mới chiếu lấy (SID, Name).",
+        "rule": "Phép chọn σ phải thực hiện TRƯỚC phép chiếu π nếu điều kiện lọc sử dụng các thuộc tính (GPA, Semester) sẽ bị loại bỏ sau phép chiếu.",
+        "steps": [
+          "Nối STUDENT ⋈ ENROLL theo cột chung SID để biết sinh viên đăng ký ở học kỳ nào.",
+          "Lọc σ_(GPA≥3.2 ∧ Semester='2025_Spring') trên kết quả nối (khi cả GPA và Semester vẫn còn).",
+          "Cuối cùng chiếu π_(SID,Name) để trả về cặp thuộc tính đề yêu cầu."
+        ],
+        "optionAnalysis": [
+          "Đúng. Nối STUDENT và ENROLL, lọc đủ hai điều kiện khi còn đủ cột, rồi chiếu lấy SID, Name.",
+          "Sai thứ tự toán tử: sau khi chiếu π_(SID,Name), hai cột GPA và Semester đã bị loại bỏ nên σ bên ngoài không hợp lệ.",
+          "Sai tên bảng: thuộc tính Semester nằm ở ENROLL chứ không nằm ở STUDENT, và GPA nằm ở STUDENT chứ không nằm ở ENROLL.",
+          "Sai tên bảng: đề không có bảng COURSE và thuộc tính Semester nằm trong ENROLL chứ không ở COURSE."
+        ],
+        "examTip": "Bẫy siêu hay gặp trong Nhóm 3: đảo thứ tự σ ra ngoài π làm mất cột điều kiện! Luôn kiểm tra xem cột trong σ còn tồn tại ở đầu vào của nó hay không."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-016",
+      "index": 266,
+      "examNumber": 16,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Cho STUDENT(SID, Name, Major, GPA), COURSE(CID, Title, Dept, Credits), ENROLL(SID, CID, Semester, Grade). Lấy SID của sinh viên có Major là 'CS' nhưng chưa đăng ký bất kỳ môn nào có Credits lớn hơn hoặc bằng 4. Biểu thức đúng là:",
+      "choices": [
+        "π_(SID)(σ_(Major='CS')(STUDENT)) − π_(SID)(σ_(Major='CS')(STUDENT) ⋈ σ_(Credits≥4)(ENROLL))",
+        "π_(SID)(σ_(Major='CS')(STUDENT)) ∩ π_(SID)(ENROLL ⋈ σ_(Credits≥4)(COURSE))",
+        "π_(SID)(σ_(Major='CS')(STUDENT) ⋈ ENROLL) − π_(SID)(σ_(Major='CS')(STUDENT) ⋈ ENROLL ⋈ σ_(Credits≥4)(COURSE))",
+        "π_(SID)(σ_(Major='CS')(STUDENT)) − π_(SID)(σ_(Major='CS')(STUDENT) ⋈ ENROLL ⋈ σ_(Credits≥4)(COURSE))"
+      ],
+      "answer": 3,
+      "correctAnswers": [3],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "D đúng: lấy toàn bộ sinh viên CS, trừ đi các sinh viên CS đã đăng ký ít nhất một môn có Credits ≥ 4. A sai vì ENROLL không có thuộc tính Credits. B (phép giao) lấy ngược lại: sinh viên CS ĐÃ đăng ký môn ≥ 4 tín chỉ. C sai vì vế đầu chỉ lấy sinh viên CS đã đăng ký ít nhất một môn, bỏ sót sinh viên CS chưa đăng ký môn nào.",
+      "explanation": {
+        "summary": "Lấy toàn bộ SID sinh viên ngành CS, rồi trừ đi SID các sinh viên ngành CS đã đăng ký ít nhất một môn có Credits ≥ 4.",
+        "rule": "Mẫu truy vấn phủ định 'A thỏa P nhưng chưa từng liên kết với B thỏa Q': π_ID(σ_P(A)) − π_ID(σ_P(A) ⋈ Link ⋈ σ_Q(B)). Vế bị trừ KHÔNG được nối với Link để tránh bỏ sót các bản ghi chưa có liên kết nào.",
+        "steps": [
+          "Vế trái (tập nguồn đầy đủ): mọi sinh viên có Major='CS', kể cả sinh viên chưa đăng ký bất kỳ môn nào -> π_(SID)(σ_(Major='CS')(STUDENT)).",
+          "Vế phải (tập cần loại bỏ): sinh viên CS đã đăng ký môn có Credits ≥ 4 -> cần nối cả STUDENT, ENROLL và COURSE (vì Credits thuộc COURSE) -> π_(SID)(σ_(Major='CS')(STUDENT) ⋈ ENROLL ⋈ σ_(Credits≥4)(COURSE)).",
+          "Lấy hiệu hai tập thu được đúng các sinh viên CS chưa đăng ký môn ≥ 4 tín chỉ nào."
+        ],
+        "optionAnalysis": [
+          "Sai vì lọc σ_(Credits≥4) trên ENROLL, trong khi thuộc tính Credits nằm ở bảng COURSE chứ không ở ENROLL.",
+          "Sai vì dùng phép giao (∩), trả về ngược lại: sinh viên CS ĐÃ đăng ký môn có Credits ≥ 4.",
+          "Sai tinh vi: vế trái nối STUDENT ⋈ ENROLL sẽ làm rơi mất những sinh viên CS chưa đăng ký bất kỳ môn học nào (họ cũng thỏa mãn 'chưa đăng ký môn ≥ 4 tín chỉ').",
+          "Đúng. Vế trái lấy đủ mọi sinh viên CS, vế phải nối đủ 3 bảng để tìm sinh viên CS có đăng ký môn ≥ 4 tín chỉ rồi thực hiện phép trừ."
+        ],
+        "examTip": "Cẩn thận phân biệt giữa 'chưa đăng ký môn ≥ 4 tín chỉ' (bao gồm cả sinh viên chưa đăng ký môn nào -> vế trái chỉ lấy từ STUDENT) với 'có đăng ký nhưng không có môn ≥ 4 tín chỉ'."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-017",
+      "index": 267,
+      "examNumber": 17,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Cho STUDENT(SID, Name, Major, GPA), COURSE(CID, Title, Dept, Credits), ENROLL(SID, CID, Semester, Grade). Lấy Title của các môn thuộc Dept có giá trị là 'CS' mà chưa có sinh viên nào có GPA lớn hơn 3.5 đăng ký. Biểu thức đúng là:",
+      "choices": [
+        "π_(Title)(σ_(Dept='CS')(COURSE)) − π_(Title)(σ_(GPA>3.5)(STUDENT) ⋈ ENROLL ⋈ COURSE)",
+        "π_(Title)(σ_(Dept='CS')(COURSE)) − π_(Title)(σ_(Dept='CS')(σ_(GPA>3.5)(STUDENT) ⋈ ENROLL ⋈ COURSE))",
+        "σ_(Dept='CS')(π_(Title)(COURSE)) − π_(Title)(σ_(GPA>3.5)(STUDENT ⋈ ENROLL))",
+        "σ_(Title)(π_(Dept='CS')(COURSE)) − σ_(Title)(π_(Dept='CS')(π_(GPA>3.5)(STUDENT) ⋈ ENROLL ⋈ COURSE))"
+      ],
+      "answer": 1,
+      "correctAnswers": [1],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Lấy Title các môn khoa CS, trừ đi Title các môn khoa CS mà đã có sinh viên GPA > 3.5 đăng ký.",
+        "rule": "Khi lấy hiệu trên thuộc tính không khóa (Title), cần giữ điều kiện Dept='CS' ở cả hai vế của phép trừ, đồng thời luôn lọc σ trước khi chiếu π.",
+        "steps": [
+          "Vế trái: tất cả Title của các môn có Dept='CS' -> π_(Title)(σ_(Dept='CS')(COURSE)).",
+          "Vế phải: Title của các môn có Dept='CS' đã được sinh viên có GPA > 3.5 đăng ký -> π_(Title)(σ_(Dept='CS')(σ_(GPA>3.5)(STUDENT) ⋈ ENROLL ⋈ COURSE)).",
+          "Lấy vế trái trừ vế phải để loại bỏ những môn CS đã có sinh viên GPA > 3.5 đăng ký."
+        ],
+        "optionAnalysis": [
+          "Chưa chặt: vế phải thiếu lọc Dept='CS'. Nếu một môn thuộc khoa khác trùng Title với một môn khoa CS và có sinh viên GPA > 3.5 học, phép trừ sẽ loại nhầm môn khoa CS.",
+          "Đúng. Giữ điều kiện Dept='CS' ở cả hai vế, nối đủ 3 bảng và thực hiện σ trước π.",
+          "Sai: vế trái viết σ_(Dept='CS')(π_(Title)(COURSE)) bị mất cột Dept sau khi chiếu; vế phải thiếu bảng COURSE nên không có cột Title.",
+          "Sai cú pháp toán tử: viết nhầm σ_(Title) và π_(Dept='CS'), đánh tráo hoàn toàn vai trò của phép chọn σ và phép chiếu π."
+        ],
+        "examTip": "Phân biệt dứt khoát ký hiệu: σ (sigma - Select) đi với điều kiện lọc hàng (=, >, <, ∧); π (pi - Project) đi với danh sách tên cột."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-018",
+      "index": 268,
+      "examNumber": 18,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Cho STUDENT(SID, Name, GPA), ENROLL(SID, CID, Semester, Grade). Lấy các cặp (SID, CID) của sinh viên có GPA lớn hơn 3.0. Biểu thức đúng là:",
+      "choices": [
+        "σ_(GPA>3.0)(π_(SID,CID)(STUDENT ⋈ ENROLL))",
+        "π_(SID,CID)(σ_(GPA>3.0)(STUDENT ⋈ ENROLL))",
+        "σ_(GPA>3.0)(π_(SID)(STUDENT ⋈ ENROLL))",
+        "σ_(SID,CID)(π_(GPA>3.0)(STUDENT ⋈ ENROLL))"
+      ],
+      "answer": 1,
+      "correctAnswers": [1],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Nối STUDENT với ENROLL theo SID, lọc các dòng có GPA > 3.0 rồi mới chiếu lấy cặp thuộc tính (SID, CID).",
+        "rule": "Luôn áp dụng σ (lọc hàng) trước π (chiếu cột) khi cột điều kiện không nằm trong danh sách chiếu.",
+        "steps": [
+          "Nối STUDENT ⋈ ENROLL theo SID để kết hợp GPA (ở STUDENT) và CID (ở ENROLL).",
+          "Lọc các sinh viên thỏa GPA > 3.0 bằng σ_(GPA>3.0).",
+          "Chiếu lấy hai cột kết quả bằng π_(SID,CID)."
+        ],
+        "optionAnalysis": [
+          "Sai thứ tự: chiếu π_(SID,CID) trước làm mất cột GPA, nên σ_(GPA>3.0) bên ngoài không chạy được.",
+          "Đúng. Nối hai bảng, lọc GPA > 3.0 trước rồi mới chiếu (SID, CID).",
+          "Sai: vừa sai thứ tự σ/π (mất cột GPA), vừa thiếu cột CID trong danh sách chiếu.",
+          "Sai ký hiệu toán tử: đảo ngược vai trò σ và π (viết σ_(SID,CID) và π_(GPA>3.0))."
+        ],
+        "examTip": "Đọc từ trong ngoặc ra ngoài: Nối (⋈) -> Chọn (σ) -> Chiếu (π) là trình tự chuẩn an toàn nhất."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-019",
+      "index": 269,
+      "examNumber": 19,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Cho STUDENT, COURSE(CID, Title, Dept), ENROLL(SID, CID, Semester, Grade). Lấy Name của sinh viên đăng ký học môn có title là 'Database'. Biểu thức đúng là:",
+      "choices": [
+        "π_(Name)(σ_(Title='Database')(STUDENT ⋈ ENROLL ⋈ COURSE))",
+        "σ_(Name)(π_(Title='Database')(STUDENT ⋈ ENROLL ⋈ COURSE))",
+        "π_(Name)(σ_{CID∈π_(CID)(σ_(Title='Database')(COURSE))}(STUDENT ⋈ ENROLL))",
+        "σ_(Name)(π_{CID∈π_(CID)(σ_(Title='Database')(COURSE))}(STUDENT ⋈ ENROLL))"
+      ],
+      "answer": 0,
+      "correctAnswers": [0],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Nối 3 bảng STUDENT ⋈ ENROLL ⋈ COURSE, lọc Title='Database' rồi chiếu lấy Name.",
+        "rule": "Trong đại số quan hệ chuẩn, điều kiện trong σ chỉ chứa các phép so sánh đơn giữa thuộc tính và hằng/thuộc tính (không chứa truy vấn con lồng nhau dạng ∈); để liên kết dữ liệu giữa nhiều bảng phải dùng phép nối ⋈.",
+        "steps": [
+          "Name nằm ở STUDENT, Title nằm ở COURSE, liên kết đăng ký nằm ở ENROLL -> nối STUDENT ⋈ ENROLL ⋈ COURSE.",
+          "Lọc các bản ghi của môn 'Database' bằng σ_(Title='Database').",
+          "Chiếu lấy Name bằng π_(Name)."
+        ],
+        "optionAnalysis": [
+          "Đúng. Biểu thức đại số quan hệ hợp lệ: nối 3 bảng, lọc Title='Database', chiếu Name.",
+          "Sai: đảo ngược hoàn toàn ký hiệu σ và π.",
+          "Sai chuẩn đại số quan hệ: dùng vị từ tập hợp lồng nhau 'CID ∈ π_CID(...)' (kiểu SQL IN) bên trong phép chọn σ, không thuộc cú pháp đại số quan hệ cơ bản.",
+          "Sai: vừa đảo ký hiệu σ và π, vừa dùng điều kiện lồng nhau không hợp lệ."
+        ],
+        "examTip": "Đại số quan hệ thuần túy không có toán tử IN / ∈ trong σ; khi cần lọc theo bảng khác hãy nối (⋈) bảng đó vào."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-020",
+      "index": 270,
+      "examNumber": 20,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Cho STUDENT(SID, Name, Major, GPA). Lấy (SID, Name) của sinh viên có Major là 'CS'. Biểu thức đại số quan hệ nào đúng?",
+      "choices": [
+        "σ_(Major='CS')(STUDENT)",
+        "π_(SID,Name)(STUDENT)",
+        "π_(SID,Name)(σ_(Major='CS')(STUDENT))",
+        "σ_(Major='CS')(π_(SID,Name)(STUDENT))"
+      ],
+      "answer": 2,
+      "correctAnswers": [2],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Lọc các dòng có Major='CS' trên bảng STUDENT bằng σ, rồi chiếu lấy hai cột (SID, Name) bằng π.",
+        "rule": "Phép chọn σ giữ các hàng thỏa điều kiện nhưng giữ nguyên toàn bộ cột; phép chiếu π chỉ giữ lại các cột được liệt kê. Phải chọn trước khi chiếu nếu cột điều kiện bị loại bỏ.",
+        "steps": [
+          "Bước 1 (lọc hàng): σ_(Major='CS')(STUDENT) giữ lại sinh viên ngành CS (vẫn còn đủ 4 cột SID, Name, Major, GPA).",
+          "Bước 2 (chọn cột): π_(SID,Name)(...) chỉ trích xuất hai cột SID và Name."
+        ],
+        "optionAnalysis": [
+          "Sai vì thiếu phép chiếu: trả về tất cả 4 cột (SID, Name, Major, GPA) thay vì chỉ (SID, Name).",
+          "Sai vì thiếu phép chọn: trả về (SID, Name) của tất cả sinh viên mọi ngành.",
+          "Đúng. Lọc Major='CS' trước rồi chiếu lấy (SID, Name).",
+          "Sai thứ tự: chiếu π_(SID,Name) trước làm mất cột Major nên σ_(Major='CS') bên ngoài không hợp lệ."
+        ],
+        "examTip": "Kiểm tra nhanh 2 bước: đủ cả σ và π chưa, và σ có nằm trong ngoặc của π không."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-021",
+      "index": 271,
+      "examNumber": 21,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Cho quan hệ STUDENT(SID, Name, Major, GPA) lưu trữ thông tin của sinh viên, COURSE(CID, Title, Dept) lưu trữ thông tin môn học, ENROLL(SID, CID, Semester, Grade) lưu trữ thông tin đăng ký học. Lấy danh sách Title các môn mà chưa có sinh viên nào đăng ký. Biểu thức đúng là:",
+      "choices": [
+        "π_(Title)(COURSE) − π_(Title)(ENROLL)",
+        "π_(Title)(COURSE) − π_(Title)(COURSE ⋈ ENROLL)",
+        "π_(Title)(COURSE ⋈ ENROLL)",
+        "π_(Title)(ENROLL) − π_(Title)(COURSE)"
+      ],
+      "answer": 1,
+      "correctAnswers": [1],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Lấy tập Title của tất cả môn học trong COURSE, trừ đi tập Title của các môn đã có người đăng ký (COURSE ⋈ ENROLL).",
+        "rule": "Để tìm bản ghi chưa từng xuất hiện ở bảng liên kết, lấy tất cả bản ghi ở bảng gốc trừ đi phần nối khớp được với bảng liên kết.",
+        "steps": [
+          "Tập 1: Title tất cả các môn học -> π_(Title)(COURSE).",
+          "Tập 2: Title các môn có ít nhất 1 lượt đăng ký -> nối COURSE ⋈ ENROLL (theo CID) rồi chiếu π_(Title).",
+          "Hiệu π_(Title)(COURSE) − π_(Title)(COURSE ⋈ ENROLL) cho ra Title các môn chưa có sinh viên nào đăng ký."
+        ],
+        "optionAnalysis": [
+          "Sai vì bảng ENROLL không có thuộc tính Title, nên π_(Title)(ENROLL) không hợp lệ.",
+          "Đúng. Nối COURSE với ENROLL theo CID để lấy Title các môn đã có đăng ký rồi trừ khỏi tập Title của COURSE.",
+          "Sai vì trả về ngược lại: Title các môn ĐÃ có sinh viên đăng ký.",
+          "Sai vì ENROLL không có cột Title và bị đảo ngược chiều phép trừ."
+        ],
+        "examTip": "Lưu ý thêm: nếu muốn chính xác cả khi hai môn khác mã CID nhưng trùng Title, nên trừ theo khóa CID trước rồi mới nối lại lấy Title: π_Title((π_CID(COURSE) − π_CID(ENROLL)) ⋈ COURSE); trong 4 lựa chọn đã cho thì phương án trừ π_Title(COURSE ⋈ ENROLL) là biểu thức hợp lệ duy nhất."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-022",
+      "index": 272,
+      "examNumber": 22,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Cho quan hệ STUDENT(SID, Name, Major, GPA) lưu trữ thông tin của sinh viên, COURSE(CID, Title, Dept) lưu trữ thông tin môn học, ENROLL(SID, CID, Semester, Grade) lưu trữ thông tin đăng ký học. Lấy SID của các sinh viên đã đăng ký ít nhất một học phần thuộc khoa Dept = 'CS'. Biểu thức đại số quan hệ nào sau đây là đúng?",
+      "choices": [
+        "π_(SID)​(ENROLL⋈COURSE)",
+        "π_(SID)(σ_(Dept=′CS′)(ENROLL⋈COURSE))",
+        "π_(SID)​(σ_(Dept='CS')​(COURSE))",
+        "π_(SID)​(σ_(Dept='CS')​(STUDENT⋈ENROLL))"
+      ],
+      "answer": 1,
+      "correctAnswers": [1],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Nối ENROLL với COURSE theo CID, lọc các môn có Dept='CS' rồi chiếu lấy SID của sinh viên.",
+        "rule": "SID nằm ở ENROLL, Dept nằm ở COURSE, hai bảng có khóa nối chung là CID -> nối ENROLL ⋈ COURSE, lọc Dept='CS', chiếu SID.",
+        "steps": [
+          "Nối ENROLL ⋈ COURSE theo CID để mỗi dòng đăng ký có thêm thông tin Dept của môn học.",
+          "Lọc các đăng ký thuộc khoa CS bằng σ_(Dept='CS').",
+          "Chiếu lấy SID bằng π_(SID) (tự khử trùng nếu một sinh viên đăng ký nhiều môn CS)."
+        ],
+        "optionAnalysis": [
+          "Sai vì thiếu điều kiện lọc Dept='CS' (trả về mọi sinh viên đăng ký bất kỳ môn nào).",
+          "Đúng. Nối ENROLL với COURSE, lọc Dept='CS' rồi chiếu SID.",
+          "Sai vì bảng COURSE không chứa thuộc tính SID nên π_(SID) không hợp lệ.",
+          "Sai vì STUDENT ⋈ ENROLL không chứa thuộc tính Dept (Dept nằm ở bảng COURSE)."
+        ],
+        "examTip": "Nhìn nhanh tên cột ở từng bảng: cần SID (có sẵn trong ENROLL) và Dept (trong COURSE) -> chỉ cần nối ENROLL và COURSE, không cần nối thêm STUDENT."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-023",
+      "index": 273,
+      "examNumber": 23,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Cho quan hệ STUDENT(SID, Name, Major, GPA) lưu trữ thông tin của sinh viên, COURSE(CID, Title, Dept) lưu trữ thông tin môn học, ENROLL(SID, CID, Semester, Grade) lưu trữ thông tin đăng ký học. Lấy cặp (SID, CID) của sinh viên có GPA > 3.0. Biểu thức đúng là:",
+      "choices": [
+        "π_(SID,CID)(σ_(GPA>3.0)(STUDENT ⋈ ENROLL))",
+        "σ_(GPA>3.0)(π_(SID,CID)(STUDENT ⋈ ENROLL))",
+        "π_(SID,CID)(STUDENT)",
+        "π_(SID,CID)(σ_(GPA>3.0)(ENROLL))"
+      ],
+      "answer": 0,
+      "correctAnswers": [0],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Nối STUDENT với ENROLL theo SID, lọc sinh viên có GPA > 3.0 rồi chiếu lấy cặp (SID, CID).",
+        "rule": "GPA thuộc STUDENT, CID thuộc ENROLL -> cần nối hai bảng theo SID, thực hiện σ_(GPA>3.0) trước rồi mới chiếu π_(SID,CID).",
+        "steps": [
+          "Nối STUDENT ⋈ ENROLL theo SID.",
+          "Lọc các bộ có GPA > 3.0 bằng σ_(GPA>3.0).",
+          "Chiếu lấy hai cột kết quả π_(SID,CID)."
+        ],
+        "optionAnalysis": [
+          "Đúng. Nối đúng hai bảng cần thiết, lọc GPA > 3.0 trước rồi chiếu (SID, CID).",
+          "Sai thứ tự toán tử: chiếu π_(SID,CID) trước làm mất cột GPA nên σ_(GPA>3.0) bên ngoài lỗi.",
+          "Sai vì bảng STUDENT không có cột CID và không lọc GPA > 3.0.",
+          "Sai vì bảng ENROLL không có cột GPA."
+        ],
+        "examTip": "Luôn kiểm tra phạm vi thuộc tính: GPA chỉ có ở STUDENT, CID chỉ có ở ENROLL/COURSE."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-024",
+      "index": 274,
+      "examNumber": 24,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Cho quan hệ STUDENT(SID, Name, Major, GPA) lưu trữ thông tin của sinh viên, COURSE(CID, Title, Dept) lưu trữ thông tin môn học, ENROLL(SID, CID, Semester, Grade) lưu trữ thông tin đăng ký học. Lấy tên sinh viên đăng ký học môn có Title là 'Database'. Biểu thức đúng là:",
+      "choices": [
+        "π_(Name)(STUDENT ⋈ ENROLL)",
+        "π_(Name)(σ_(Title='Database')(STUDENT))",
+        "π_(Name)(σ_(Title='Database')(STUDENT ⋈ ENROLL ⋈ COURSE))",
+        "π_(Name)(σ_(Title='Database')(ENROLL ⋈ COURSE))"
+      ],
+      "answer": 2,
+      "correctAnswers": [2],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Nối 3 bảng STUDENT ⋈ ENROLL ⋈ COURSE, lọc Title='Database' rồi chiếu lấy Name.",
+        "rule": "Name nằm ở STUDENT, Title nằm ở COURSE, liên kết đăng ký nằm ở ENROLL -> phải nối đủ cả 3 bảng qua SID và CID.",
+        "steps": [
+          "Nối STUDENT ⋈ ENROLL (qua SID) ⋈ COURSE (qua CID).",
+          "Lọc môn có Title='Database' bằng σ_(Title='Database').",
+          "Chiếu lấy cột Name bằng π_(Name)."
+        ],
+        "optionAnalysis": [
+          "Sai vì thiếu bảng COURSE và thiếu điều kiện lọc Title='Database'.",
+          "Sai vì bảng STUDENT không có thuộc tính Title.",
+          "Đúng. Nối đủ 3 bảng, lọc đúng môn 'Database' rồi chiếu Name.",
+          "Sai vì ENROLL ⋈ COURSE không có thuộc tính Name (Name nằm ở STUDENT)."
+        ],
+        "examTip": "Muốn đi từ thuộc tính của STUDENT (Name) sang thuộc tính của COURSE (Title) luôn phải đi qua cầu nối ENROLL."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-025",
+      "index": 275,
+      "examNumber": 25,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Cho quan hệ STUDENT(SID, Name, Major, GPA) lưu trữ thông tin của sinh viên. Lấy (SID, Name) của sinh viên có Major = 'CS'. Biểu thức đúng là:",
+      "choices": [
+        "π_(SID,Name)(STUDENT)",
+        "σ_(Major='CS')(STUDENT)",
+        "π_(SID,Name)(σ_(Major='CS')(STUDENT))",
+        "σ_(Major='CS')(π_(SID,Name)(STUDENT))"
+      ],
+      "answer": 2,
+      "correctAnswers": [2],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Lọc σ_(Major='CS')(STUDENT) trước để giữ sinh viên ngành CS, sau đó chiếu π_(SID,Name) lấy hai cột yêu cầu.",
+        "rule": "Phép chọn σ thực hiện trước phép chiếu π khi cột điều kiện (Major) không có trong danh sách cột đầu ra.",
+        "steps": [
+          "Bước 1: σ_(Major='CS')(STUDENT) lọc ra các dòng sinh viên ngành CS.",
+          "Bước 2: π_(SID,Name)(...) trích xuất đúng hai cột SID và Name."
+        ],
+        "optionAnalysis": [
+          "Sai vì không lọc điều kiện Major='CS'.",
+          "Sai vì không chiếu bỏ hai cột thừa Major và GPA.",
+          "Đúng. Lọc trước, chiếu sau, đủ và đúng cả hai thao tác.",
+          "Sai thứ tự: sau π_(SID,Name) không còn cột Major để σ lọc."
+        ],
+        "examTip": "Câu biến thể viết gọn của câu lấy (SID, Name) sinh viên CS: luôn chọn dạng π_cột(σ_điều_kiện(BẢNG))."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-026",
+      "index": 276,
+      "examNumber": 26,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Tính phân phối đúng của phép chọn trên quan hệ được tạo bởi hợp:",
+      "choices": [
+        "σ_θ(R ∪ S) = σ_θ(R) ∩ σ_θ(S)",
+        "σ_θ(R ∪ S) = σ_θ(R) ∪ σ_θ(S)",
+        "σ_θ(R ∪ S) = σ_θ(R) × σ_θ(S)",
+        "Không có tính phân phối"
+      ],
+      "answer": 1,
+      "correctAnswers": [1],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Phép chọn phân phối qua phép hợp: σ_θ(R ∪ S) = σ_θ(R) ∪ σ_θ(S).",
+        "rule": "Luật đẩy phép chọn xuống qua phép hợp giữ nguyên toán tử ∪.",
+        "steps": [
+          "Bộ t thuộc vế trái ⇔ (t ∈ R ∨ t ∈ S) ∧ θ(t).",
+          "Theo luật phân phối logic: ⇔ (t ∈ R ∧ θ(t)) ∨ (t ∈ S ∧ θ(t)) ⇔ t ∈ σ_θ(R) ∪ σ_θ(S)."
+        ],
+        "optionAnalysis": [
+          "Sai vì biến phép hợp (∪) thành phép giao (∩).",
+          "Đúng. Phép chọn phân phối chính xác qua phép hợp và giữ nguyên dấu ∪.",
+          "Sai vì biến phép hợp thành tích Đề-các (×).",
+          "Sai vì phép chọn có tính phân phối qua hợp, giao và hiệu."
+        ],
+        "examTip": "Trong ngân hàng đề PTIT, nhóm câu tính chất tương đương ĐSQH thường xuất hiện lặp lại với câu chữ hơi khác; nắm chắc quy tắc gốc là ăn trọn điểm."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-027",
+      "index": 277,
+      "examNumber": 27,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Cho R(A,B), S(B,C), phép chiếu π_{A,C}(R ⋈ S) tương đương với đáp án nào dưới đây",
+      "choices": [
+        "π_{A,C}(R ⋈ S) = (π_A R) ⋈ (π_C S)",
+        "π_{A,C}(R ⋈ S) = π_{A,C}((π_{A,B}R) ⋈ (π_{B,C}S))",
+        "π_{A,C}(R × S) = (π_{A,B}R) ⋈ (π_{B,C}S)",
+        "π_{A,C}(R ⋈ S) = (π_A R) × (π_C S)"
+      ],
+      "answer": 1,
+      "correctAnswers": [1],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Phép chiếu π_{A,C}(R ⋈ S) khi đẩy xuống từng nhánh phải giữ lại thuộc tính nối chung B: π_{A,C}((π_{A,B}R) ⋈ (π_{B,C}S)).",
+        "rule": "Đẩy phép chiếu qua natural join đòi hỏi mỗi nhánh vẫn giữ toàn bộ thuộc tính xuất hiện trong điều kiện nối (ở đây là B) và trong kết quả đầu ra.",
+        "steps": [
+          "Thuộc tính chung của R(A,B) và S(B,C) là B.",
+          "Nếu chiếu bỏ B ở R và S trước khi nối, phép nối mất cột chung để so khớp.",
+          "Giữ (A,B) ở R và (B,C) ở S, thực hiện nối theo B, rồi mới chiếu ngoài cùng lấy (A,C)."
+        ],
+        "optionAnalysis": [
+          "Sai vì bỏ cột nối B trước khi nối, khiến (π_A R) ⋈ (π_C S) thành tích Đề-các.",
+          "Đúng. Bảo toàn cột nối B trước phép join rồi mới chiếu bỏ B ở bước cuối.",
+          "Sai vì vế trái thay natural join bằng tích Đề-các (×).",
+          "Sai vì thay phép nối theo B bằng tích Đề-các không điều kiện."
+        ],
+        "examTip": "Luôn kiểm tra cột chung B có còn nằm trong hai phép chiếu bên trong dấu ⋈ hay không."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-028",
+      "index": 278,
+      "examNumber": 28,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "RA làm việc theo ngữ nghĩa tập hợp (Set semantic). Phép SQL tương ứng với hợp trong RA là:",
+      "choices": ["EXCEPT", "INTERSECT", "UNION", "UNION ALL"],
+      "answer": 2,
+      "correctAnswers": [2],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Ngữ nghĩa tập hợp (set semantics) loại bỏ bộ trùng, nên phép hợp trong đại số quan hệ tương ứng với UNION trong SQL.",
+        "rule": "UNION trong SQL loại bỏ dòng trùng (tập hợp), còn UNION ALL giữ nguyên dòng trùng (đa tập).",
+        "steps": [
+          "Đại số quan hệ thuần túy xem mỗi quan hệ là một tập hợp (set), không có hai bộ giống hệt nhau.",
+          "Trong SQL, toán tử hợp có khử trùng lặp là UNION."
+        ],
+        "optionAnalysis": [
+          "Sai. EXCEPT là phép hiệu (−).",
+          "Sai. INTERSECT là phép giao (∩).",
+          "Đúng. UNION hợp hai kết quả và khử các dòng trùng lặp theo đúng ngữ nghĩa tập hợp.",
+          "Sai. UNION ALL giữ lại mọi dòng trùng lặp (bag semantics)."
+        ],
+        "examTip": "Thấy từ 'Set semantic / không trùng lặp' + 'hợp' -> chọn ngay UNION, tránh bẫy UNION ALL."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-029",
+      "index": 279,
+      "examNumber": 29,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Đẳng thức ngữ nghĩa nào dưới đây luôn đúng trong đại số quan hệ?",
+      "choices": [
+        "σ_θ(σ_θ(R)) = σ_θ(R)",
+        "π_X(π_Y(R)) = π_Y(R) với mọi X,Y",
+        "σ_θ(R) = R với mọi θ",
+        "π_X(R) = R với mọi X"
+      ],
+      "answer": 0,
+      "correctAnswers": [0],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Đẳng thức luôn đúng là tính lũy đẳng của phép chọn: σ_θ(σ_θ(R)) = σ_θ(R).",
+        "rule": "Áp dụng phép chọn σ_θ hai lần liên tiếp với cùng điều kiện θ luôn trả về đúng kết quả của một lần lọc.",
+        "steps": [
+          "Mọi bộ đã vượt qua lần lọc σ_θ đầu tiên đều thỏa θ(t) = true.",
+          "Đem qua lần lọc σ_θ thứ hai, tất cả các bộ này đều tiếp tục thỏa θ nên kết quả giữ nguyên."
+        ],
+        "optionAnalysis": [
+          "Đúng. Luôn đúng với mọi quan hệ R và mọi biểu thức điều kiện θ.",
+          "Sai. Chỉ đúng khi X ⊇ Y và thậm chí khi X ⊂ Y thì kết quả là π_X(R) chứ không phải π_Y(R).",
+          "Sai. Chỉ đúng khi θ luôn đúng với mọi bộ của R.",
+          "Sai. Chỉ đúng khi X bằng toàn bộ tập thuộc tính của R."
+        ],
+        "examTip": "Cẩn thận các câu chứa cụm 'với mọi X, Y' hay 'với mọi θ': chỉ cần nghĩ ra 1 phản ví dụ đơn giản là loại được ngay."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-030",
+      "index": 280,
+      "examNumber": 30,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Mục đích chính của phép đổi tên ρ trong join tự nhiên là:",
+      "choices": [
+        "Tránh đụng tên thuộc tính trước khi join",
+        "Xóa thuộc tính",
+        "Loại bỏ bộ trùng",
+        "Sắp xếp kết quả"
+      ],
+      "answer": 0,
+      "correctAnswers": [0],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Phép đổi tên ρ trước khi nối tự nhiên dùng để tránh đụng tên thuộc tính ngoài ý muốn (hoặc phân biệt cột khi tự nối).",
+        "rule": "Natural join khớp tự động mọi cặp cột trùng tên; ρ đổi tên bảng hoặc tên cột trước khi nối để kiểm soát tập cột so khớp.",
+        "steps": [
+          "Nếu hai quan hệ có thuộc tính trùng tên nhưng khác ý nghĩa, natural join sẽ vô tình ép chúng phải bằng nhau.",
+          "Dùng ρ đổi tên cột trước khi nối giúp tránh xung đột tên này."
+        ],
+        "optionAnalysis": [
+          "Đúng. Tránh đụng tên thuộc tính ngoài ý muốn trước khi thực hiện natural join.",
+          "Sai. Xóa bớt cột là việc của phép chiếu π.",
+          "Sai. Đại số quan hệ theo ngữ nghĩa tập hợp không có bộ trùng, không cần ρ để khử trùng.",
+          "Sai. ρ không sắp xếp các bộ dữ liệu."
+        ],
+        "examTip": "Nhớ chữ cái Hy Lạp ρ (rho) = Rename (đổi tên)."
+      },
+      "hasImage": false,
+      "shuffleSafe": true,
+      "duplicateOf": "ra-005"
+    },
+    {
+      "id": "ra-031",
+      "index": 281,
+      "examNumber": 31,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Với R(A,B) và S(B), biểu thức trả về các bộ của R không có B khớp trong S :",
+      "choices": ["R − π_{A,B}(R ⋈ S)", "σ_{B ∉ S}(R)", "π_A(R) − π_A(S)", "R ÷ S"],
+      "answer": 0,
+      "correctAnswers": [0],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Các bộ của R(A,B) không có giá trị B khớp trong S(B) được tính bằng R − π_{A,B}(R ⋈ S).",
+        "rule": "Lấy toàn bộ R trừ đi tập các bộ của R nối khớp được với S (cùng lược đồ A, B).",
+        "steps": [
+          "R ⋈ S giữ lại những bộ (a, b) của R có giá trị b tồn tại trong S.",
+          "Chiếu π_{A,B}(R ⋈ S) giữ đúng lược đồ (A, B) khả hợp với R.",
+          "Lấy R − π_{A,B}(R ⋈ S) thu được các bộ của R không có B khớp trong S."
+        ],
+        "optionAnalysis": [
+          "Đúng. Chuẩn xác về cả cú pháp lẫn ngữ nghĩa anti-join.",
+          "Sai. Đại số quan hệ chuẩn không hỗ trợ toán tử tập hợp ∉ bên trong phép chọn σ.",
+          "Sai. S(B) không có cột A nên π_A(S) không hợp lệ, và kết quả chỉ còn A thay vì bộ (A, B).",
+          "Sai. Phép chia R ÷ S trả về các A kết hợp với mọi B trong S."
+        ],
+        "examTip": "Mẫu 'không khớp / không tồn tại' trong RA luôn quy về phép hiệu (−) với kết quả join."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-032",
+      "index": 282,
+      "examNumber": 32,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Giả sử ta có quan hệ R(A, B) và một tập giá trị B trong quan hệ S(B). Giá trị A nào dưới đây được chọn theo tiêu chí: “A phải kết hợp với tất cả các giá trị B có trong S”?",
+      "choices": [
+        "Các cặp (A, B) không xuất hiện trong S",
+        "Các giá trị A xuất hiện với ít nhất một giá trị B trong S",
+        "Các giá trị B xuất hiện với mọi giá trị A trong R",
+        "Các giá trị A xuất hiện cùng mọi giá trị B trong S"
+      ],
+      "answer": 3,
+      "correctAnswers": [3],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Tiêu chí 'A phải kết hợp với tất cả các giá trị B có trong S' chính là kết quả của phép chia R(A,B) ÷ S(B): các giá trị A xuất hiện cùng mọi giá trị B trong S.",
+        "rule": "Định nghĩa phép chia quan hệ R(A,B) ÷ S(B) = { a ∈ π_A(R) | ∀b ∈ S, (a, b) ∈ R }.",
+        "steps": [
+          "Đề mô tả trực tiếp định nghĩa bằng lời của phép chia R(A,B) ÷ S(B).",
+          "Mỗi giá trị A được chọn phải đi cặp với toàn bộ tập giá trị B của S."
+        ],
+        "optionAnalysis": [
+          "Sai. Không lấy cặp (A, B) và không phải điều kiện 'không xuất hiện'.",
+          "Sai. 'Ít nhất một giá trị B' là phép tồn tại (tương ứng π_A(R ⋈ S)), không phải 'tất cả'.",
+          "Sai. Đảo vai trò A và B (đề hỏi chọn giá trị A, không phải B).",
+          "Đúng. Diễn đạt đúng định nghĩa phép chia: các giá trị A xuất hiện cùng mọi giá trị B trong S."
+        ],
+        "examTip": "Phân biệt lượng từ: 'ít nhất một' -> nối (⋈); 'tất cả / mọi' -> chia (÷)."
+      },
+      "hasImage": false,
+      "shuffleSafe": true
+    },
+    {
+      "id": "ra-033",
+      "index": 283,
+      "examNumber": 33,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Định nghĩa đúng của theta-join: R ⋈_θ S = ?",
+      "choices": ["σ_θ(R) ∪ σ_θ(S)", "σ_θ(R × S)", "π_θ(R × S)", "σ_θ(R) × S"],
+      "answer": 1,
+      "correctAnswers": [1],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Theta-join R ⋈_θ S được định nghĩa là σ_θ(R × S).",
+        "rule": "Nối theo điều kiện θ bằng tích Đề-các hai quan hệ rồi lọc theo điều kiện θ.",
+        "steps": [
+          "Bước 1: Tạo mọi cặp bộ bằng R × S.",
+          "Bước 2: Giữ các cặp thỏa điều kiện θ bằng σ_θ(R × S)."
+        ],
+        "optionAnalysis": [
+          "Sai. Phép hợp không ghép cột của hai quan hệ.",
+          "Đúng. Định nghĩa chuẩn của theta-join.",
+          "Sai. Phép chiếu π không dùng để lọc điều kiện θ.",
+          "Sai. Điều kiện θ liên quan đến thuộc tính của cả hai bảng nên không thể chỉ đặt σ_θ lên R."
+        ],
+        "examTip": "Theta-join = σ_θ(R × S); công thức cơ bản chắc chắn có điểm nếu gặp."
+      },
+      "hasImage": false,
+      "shuffleSafe": true,
+      "duplicateOf": "ra-008"
+    },
+    {
+      "id": "ra-034",
+      "index": 284,
+      "examNumber": 34,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Tính chất kết hợp của natural join đúng là:",
+      "choices": [
+        "(R × S) ⋈ T = R × (S ⋈ T)",
+        "(R ⋈ S) ⋈ T = R ⋈ (S ⋈ T)",
+        "Không có tính kết hợp",
+        "(R ⋈ S) × T = R ⋈ (S × T)"
+      ],
+      "answer": 1,
+      "correctAnswers": [1],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Tính chất kết hợp của nối tự nhiên là (R ⋈ S) ⋈ T = R ⋈ (S ⋈ T).",
+        "rule": "Natural join (⋈) có tính kết hợp: thay đổi dấu ngoặc khi nối nhiều bảng không làm thay đổi tập kết quả.",
+        "steps": [
+          "Nối (R ⋈ S) trước rồi nối T, hay nối (S ⋈ T) trước rồi nối R đều áp dụng cùng tập điều kiện bằng nhau trên các thuộc tính trùng tên.",
+          "Do đó (R ⋈ S) ⋈ T = R ⋈ (S ⋈ T)."
+        ],
+        "optionAnalysis": [
+          "Sai vì pha trộn phép nhân Đề-các (×) với nối tự nhiên (⋈).",
+          "Đúng. Biểu thức chuẩn của tính kết hợp cho natural join.",
+          "Sai vì natural join có tính kết hợp.",
+          "Sai vì pha trộn × và ⋈ nên không tương đương trong trường hợp tổng quát."
+        ],
+        "examTip": "Nhớ cả hai tính chất của ⋈: giao hoán và kết hợp (chỉ dùng cùng một dấu ⋈)."
+      },
+      "hasImage": false,
+      "shuffleSafe": true,
+      "duplicateOf": "ra-009"
+    },
+    {
+      "id": "ra-035",
+      "index": 285,
+      "examNumber": 35,
+      "chapter": "dai-so-quan-he",
+      "quizSetId": "onthiptit-dsqh",
+      "text": "Với quan hệ E, mệnh đề tương đương nào đúng? σ_{age>30}(σ_{dept='IT'}(E)) = ?",
+      "choices": [
+        "π_{age,dept}(E)",
+        "σ_{age>30}(E) × σ_{dept='IT'}(E)",
+        "σ_{age>30}(E) ∪ σ_{dept='IT'}(E)",
+        "σ_{age>30 ∧ dept='IT'}(E)"
+      ],
+      "answer": 3,
+      "correctAnswers": [3],
+      "scoreable": true,
+      "approx": false,
+      "originalExplain": "",
+      "explanation": {
+        "summary": "Hai phép chọn lồng nhau σ_{age>30}(σ_{dept='IT'}(E)) tương đương với σ_{age>30 ∧ dept='IT'}(E).",
+        "rule": "Luật gộp phép chọn: σ_{θ1}(σ_{θ2}(E)) = σ_{θ1 ∧ θ2}(E).",
+        "steps": [
+          "Một bộ vượt qua cả hai phép chọn khi thỏa đồng thời dept='IT' và age>30.",
+          "Gộp hai điều kiện bằng toán tử hội logic ∧."
+        ],
+        "optionAnalysis": [
+          "Sai. Phép chiếu π không lọc dữ liệu theo điều kiện.",
+          "Sai. Tích Đề-các ghép đôi bộ và nhân đôi thuộc tính.",
+          "Sai. Phép hợp tương ứng với điều kiện HOẶC (∨).",
+          "Đúng. Gộp hai phép chọn lồng nhau bằng toán tử VÀ (∧)."
+        ],
+        "examTip": "Chọn lồng nhau = ∧; Hợp hai phép chọn = ∨."
+      },
+      "hasImage": false,
+      "shuffleSafe": true,
+      "duplicateOf": "ra-010"
     }
   ]
 }

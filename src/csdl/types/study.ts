@@ -20,7 +20,7 @@ export interface FdLabPreset {
   target?: string;
 }
 
-export type ExamSetId = 'n1-2026' | 'n1-phan-2';
+export type ExamSetId = 'n1-2026' | 'n1-phan-2' | 'onthiptit-dsqh';
 
 export interface ExamSetMeta {
   id: ExamSetId;

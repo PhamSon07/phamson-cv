@@ -103,10 +103,10 @@ export function DashboardPage({
         <div>
           <h1 className="page-title">Ôn thi Trắc nghiệm Cơ sở dữ liệu PTIT</h1>
           <p className="page-desc">
-            Bộ {questions.length} câu thực hành lý thuyết N1 2026 &amp; N1 phần 2 ({uniqueCount} câu
-            duy nhất, {imageCount} ảnh lược đồ ERD lưu cục bộ) từ Luyen-trac-nghiem-CSDL.html, bổ
-            sung giải thích chi tiết từng bước ({PTIT_EXAM_TOTAL_QUESTIONS} câu thi thử /{' '}
-            {PTIT_EXAM_MINUTES} phút).
+            Bộ {questions.length} câu thực hành lý thuyết N1 2026, N1 phần 2 và Đại số quan hệ từ
+            onthiptit.com ({uniqueCount} câu duy nhất, {imageCount} ảnh lược đồ ERD lưu cục bộ), bổ
+            sung giải thích chi tiết từng bước ({PTIT_EXAM_TOTAL_QUESTIONS} câu thi thử chuẩn
+            5-10-5-5-5 / {PTIT_EXAM_MINUTES} phút).
           </p>
         </div>
         <div className="row-wrap">

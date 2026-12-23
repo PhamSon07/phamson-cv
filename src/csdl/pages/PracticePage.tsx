@@ -292,7 +292,7 @@ export function PracticePage({
                 setCursor(0);
               }}
             >
-              <option value="all">Cả 2 bộ đề ({questions.length} câu)</option>
+              <option value="all">Tất cả 3 bộ đề ({questions.length} câu)</option>
               {EXAM_SETS.map((ex) => (
                 <option key={ex.id} value={ex.id}>
                   {ex.name} ({ex.count} câu)

@@ -19,6 +19,13 @@ export const EXAM_SETS: ExamSetMeta[] = [
     topics: 'Phụ thuộc hàm, khóa và dạng chuẩn',
     count: 107,
   },
+  {
+    id: 'onthiptit-dsqh',
+    name: 'ĐSQH (onthiptit)',
+    title: 'Đại số quan hệ - onthiptit.com',
+    topics: 'Phép chọn σ, chiếu π, nối ⋈, chia ÷ và tương đương biểu thức',
+    count: 35,
+  },
 ];
 
 export const EXAM_SET_BY_ID: Record<ExamSetId, ExamSetMeta> = EXAM_SETS.reduce(
@@ -51,16 +58,16 @@ export const CHAPTERS: ChapterMeta[] = [
   {
     id: 'dai-so-quan-he',
     examGroup: 3,
-    examCount: 1,
+    examCount: 5,
     shortTitle: 'Nhóm 3: Đại số quan hệ',
     title: 'Đại số quan hệ',
     description:
-      'Phép chọn σ, chiếu π, nối tự nhiên ⋈, hiệu − (bộ N1 2026 nguồn có 1 câu Đại số quan hệ; 4 suất còn lại của đề thi thử 30 câu được phân bổ sang Nhóm 4 và Nhóm 5).',
+      'Phép chọn σ, chiếu π, đổi tên ρ, hợp ∪, giao ∩, hiệu −, tích Descartes ×, nối tự nhiên ⋈, theta-join, chia ÷ và các luật tương đương biểu thức.',
   },
   {
     id: 'khoa-va-chuan-hoa-csdl',
     examGroup: 4,
-    examCount: 7,
+    examCount: 5,
     shortTitle: 'Nhóm 4: Khóa & Chuẩn hóa',
     title: 'Khóa và chuẩn hóa CSDL',
     description:
@@ -69,7 +76,7 @@ export const CHAPTERS: ChapterMeta[] = [
   {
     id: 'anh-xa-erd-sang-mo-hinh-quan-he',
     examGroup: 5,
-    examCount: 7,
+    examCount: 5,
     shortTitle: 'Nhóm 5: Ánh xạ ERD',
     title: 'Ánh xạ ERD sang mô hình quan hệ',
     description:

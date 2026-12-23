@@ -15,10 +15,12 @@ import type { QuestionDataset } from './types/study';
 const dataset = rawDataset as unknown as QuestionDataset;
 
 describe('CSDL study box embedded in phamson.cv', () => {
-  it('bundles all 250 questions (N1 2026 & N1 phan 2) with at least 1 selected answer each', () => {
-    expect(dataset.questions).toHaveLength(250);
+  it('bundles all 285 questions (N1 2026, N1 phan 2 & onthiptit RA) with at least 1 selected answer each', () => {
+    expect(dataset.questions).toHaveLength(285);
     expect(dataset.questions.filter((q) => q.quizSetId === 'n1-2026')).toHaveLength(143);
     expect(dataset.questions.filter((q) => q.quizSetId === 'n1-phan-2')).toHaveLength(107);
+    expect(dataset.questions.filter((q) => q.quizSetId === 'onthiptit-dsqh')).toHaveLength(35);
+    expect(dataset.questions.filter((q) => q.chapter === 'dai-so-quan-he')).toHaveLength(36);
     expect(dataset.questions.every((q) => q.correctAnswers.length >= 1)).toBe(true);
   });
 
@@ -41,6 +43,7 @@ describe('CSDL study box embedded in phamson.cv', () => {
   it('generates and grades a 30-question PTIT mock exam cleanly including multi-answer questions', () => {
     const exam = generatePtitMockExam(dataset.questions, () => 0.42);
     expect(exam).toHaveLength(30);
+    expect(exam.filter((q) => q.chapter === 'dai-so-quan-he')).toHaveLength(5);
     for (const ch of CHAPTERS) {
       expect(exam.filter((q) => q.chapter === ch.id)).toHaveLength(ch.examCount);
     }
